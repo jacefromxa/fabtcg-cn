@@ -21,6 +21,8 @@
 // @match          https://www.thefabcube.com/*
 // @match          https://fabrec.gg/*
 // @run-at         document-idle
+// @homepageURL    https://github.com/jacefromxa/fabtcg-cn
+// @supportURL     https://github.com/jacefromxa/fabtcg-cn/issues
 // @updateURL      https://raw.githubusercontent.com/jacefromxa/fabtcg-cn/main/probe/fabtcg-cn.user.js
 // @downloadURL    https://raw.githubusercontent.com/jacefromxa/fabtcg-cn/main/probe/fabtcg-cn.user.js
 // @grant          GM_registerMenuCommand
