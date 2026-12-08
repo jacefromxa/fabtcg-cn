@@ -639,7 +639,7 @@
   "comet_collision__1": {
     "name_en": "Comet Collision",
     "name_zh": "彗星碰撞",
-    "type_zh": "闪电 法师 瞬间",
+    "type_zh": "闪电 法师 行动",
     "text_en": "Deal 3 arcane damage to any target.\nStarfall - If an instant card has been put into your graveyard this turn, instead deal 4 arcane damage.",
     "text_zh": "对任意目标造成3点奥术伤害。\n星落——若本回合有一张瞬间牌被置入你的坟场，改为造成4点奥术伤害。",
     "pitch": "1",
@@ -652,7 +652,7 @@
   "comet_collision__2": {
     "name_en": "Comet Collision",
     "name_zh": "彗星碰撞",
-    "type_zh": "闪电 法师 瞬间",
+    "type_zh": "闪电 法师 行动",
     "text_en": "Deal 2 arcane damage to any target.\nStarfall - If an instant card has been put into your graveyard this turn, instead deal 3 arcane damage.",
     "text_zh": "对任意目标造成2点奥术伤害。\n星落——若本回合有一张瞬间牌被置入你的坟场，改为造成3点奥术伤害。",
     "pitch": "2",
@@ -665,7 +665,7 @@
   "comet_collision__3": {
     "name_en": "Comet Collision",
     "name_zh": "彗星碰撞",
-    "type_zh": "闪电 法师 瞬间",
+    "type_zh": "闪电 法师 行动",
     "text_en": "Deal 1 arcane damage to any target.\nStarfall - If an instant card has been put into your graveyard this turn, instead deal 2 arcane damage.",
     "text_zh": "对任意目标造成1点奥术伤害。\n星落——若本回合有一张瞬间牌被置入你的坟场，改为造成2点奥术伤害。",
     "pitch": "3",
@@ -691,7 +691,7 @@
   "consign_to_cosmos_shock__2": {
     "name_en": "Consign to Cosmos // Shock",
     "name_zh": "放逐至宇宙冲击",
-    "type_zh": "闪电 法师 行动·光ning 瞬间",
+    "type_zh": "闪电 法师 行动 // 闪电 瞬间",
     "text_en": "Meld\nBanish X instant and/or aura cards from any graveyard, where X is the amount of arcane damage you've dealt this turn.\n//\nDeal 1 arcane damage to any target.",
     "text_zh": "凝合\n从任意坟场中放逐X张瞬间和/或光环牌，X为本回合你造成的奥术伤害量。\n//\n对任意目标造成1点奥术伤害。",
     "pitch": "2",
@@ -1770,7 +1770,7 @@
   "null_shock__2": {
     "name_en": "Null // Shock",
     "name_zh": "无效冲击",
-    "type_zh": "法师 瞬间·闪电 Instant",
+    "type_zh": "法师 瞬间 // 闪电 瞬间",
     "text_en": "Meld\nIf target instant card has cost less than the total arcane damage you've dealt to opposing heroes this turn, negate it.\n//\nDeal 1 arcane damage to any target.",
     "text_zh": "凝合\n若目标瞬间牌的费用小于本回合你对对手英雄造成的奥术伤害总量，无效它。\n//\n对任意目标造成1点奥术伤害。",
     "pitch": "2",
@@ -2186,7 +2186,7 @@
   "rampant_growth_life__2": {
     "name_en": "Rampant Growth // Life",
     "name_zh": "恣意生长//生命",
-    "type_zh": "法师 瞬间·大地 Instant",
+    "type_zh": "法师 瞬间 // 大地 瞬间",
     "text_en": "Meld\nAmp X, where X is the total {h} you've gained this turn.\n//\nGain 1{h}",
     "text_zh": "凝合\n增幅X，X为本回合你获得的生命总量。\n//\n获得1点生命。",
     "pitch": "2",

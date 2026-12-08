@@ -4005,5 +4005,57 @@
     "defense": "2",
     "source": "https://cards.fabtcg.com/card/satiate_bloodthirst/",
     "status": "machine-draft"
+  },
+  "beat_of_savagery__3": {
+    "name_en": "Beat of Savagery",
+    "name_zh": "野蛮节拍",
+    "type_zh": "蛮将 行动",
+    "text_en": "Beat Chest\nIf you've beaten chest this turn, gain {r}{r}{r}{r}.\nGo again",
+    "text_zh": "捶胸\n若本回合你捶胸过，获得{r}{r}{r}{r}。\n再动",
+    "pitch": "3",
+    "cost": "0",
+    "power": null,
+    "defense": "2",
+    "source": "https://cards.fabtcg.com/card/beat_of_savagery/",
+    "status": "machine-draft"
+  },
+  "deathbeat_bludgeon": {
+    "name_en": "Deathbeat Bludgeon",
+    "name_zh": "死拍重锤",
+    "type_zh": "蛮将 武器·Club （双手）",
+    "text_en": "Action - {r}{r}, {t}: Attack\nIf you've discarded a card with 6 or more {p} this turn, this gets +1{p}.",
+    "text_zh": "行动——支付2点资源，{t}：攻击\n若本回合你弃置过一张具有6点或更高{p}的牌，此牌获得+1力量。",
+    "pitch": null,
+    "cost": null,
+    "power": "4",
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/deathbeat_bludgeon/",
+    "status": "machine-draft"
+  },
+  "fury": {
+    "name_en": "Fury",
+    "name_zh": "狂怒",
+    "type_zh": "蛮将 衍生物·光环",
+    "text_en": "At the start of your turn, destroy this and you've beaten chest this turn.",
+    "text_zh": "在你的回合开始时，摧毁此牌，且本回合你已捶胸。",
+    "pitch": null,
+    "cost": null,
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/fury/",
+    "status": "machine-draft"
+  },
+  "tenderized__2": {
+    "name_en": "Tenderized",
+    "name_zh": "捶至软烂",
+    "type_zh": "蛮将 行动·攻击",
+    "text_en": "When this hits a hero, they lose X{h}, where X is the total damage dealt to them by clubs this turn.",
+    "text_zh": "当此牌命中英雄时，该英雄失去X点生命，X为本回合棒对其造成的总伤害。",
+    "pitch": "2",
+    "cost": "3",
+    "power": "6",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/tenderized/",
+    "status": "machine-draft"
   }
 }

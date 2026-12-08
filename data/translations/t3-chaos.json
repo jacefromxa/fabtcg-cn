@@ -284,5 +284,83 @@
     "defense": null,
     "source": "https://cards.fabtcg.com/card/quiet_streets/",
     "status": "machine-draft"
+  },
+  "back_alley_bilebank__2": {
+    "name_en": "Back Alley Bilebank",
+    "name_zh": "后巷胆汁库",
+    "type_zh": "混沌 行动·攻击",
+    "text_en": "When an activated ability or action card effect puts this face-up into a zone from your deck, create an Exertion token under a hero's control.",
+    "text_zh": "当启动式异能或行动牌效果将此外从你的牌库正面朝上置入某个区域时，在一位英雄的控制下创造一个力竭衍生物。",
+    "pitch": "2",
+    "cost": "1",
+    "power": "4",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/back_alley_bilebank/",
+    "status": "machine-draft"
+  },
+  "back_alley_bloodbank__1": {
+    "name_en": "Back Alley Bloodbank",
+    "name_zh": "后巷血库",
+    "type_zh": "混沌 行动·攻击",
+    "text_en": "When an activated ability or action card effect puts this face-up into a zone from your deck, create a Bloodrot Pox token under a hero's control.",
+    "text_zh": "当启动式异能或行动牌效果将此外从你的牌库正面朝上置入某个区域时，在一位英雄的控制下创造一个血腐疫病衍生物。",
+    "pitch": "1",
+    "cost": "1",
+    "power": "5",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/back_alley_bloodbank/",
+    "status": "machine-draft"
+  },
+  "back_alley_plasmabank__3": {
+    "name_en": "Back Alley Plasmabank",
+    "name_zh": "后巷血浆库",
+    "type_zh": "混沌 行动·攻击",
+    "text_en": "When an activated ability or action card effect puts this face-up into a zone from your deck, create an Inertia token under a hero's control.",
+    "text_zh": "当启动式异能或行动牌效果将此外从你的牌库正面朝上置入某个区域时，在一位英雄的控制下创造一个惰性衍生物。",
+    "pitch": "3",
+    "cost": "1",
+    "power": "3",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/back_alley_plasmabank/",
+    "status": "machine-draft"
+  },
+  "bloodrot_courier__1": {
+    "name_en": "Bloodrot Courier",
+    "name_zh": "血腐疫病信使",
+    "type_zh": "混沌 行动·攻击",
+    "text_en": "When this hits a hero, create a Bloodrot Pox token under the attacking and defending heroes' control.\nGo again",
+    "text_zh": "当此牌命中英雄时，在攻击英雄与防御英雄的控制下各创造一个血腐疫病衍生物。\n再动",
+    "pitch": "1",
+    "cost": "2",
+    "power": "4",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/bloodrot_courier/",
+    "status": "machine-draft"
+  },
+  "exertion_courier__2": {
+    "name_en": "Exertion Courier",
+    "name_zh": "力竭信使",
+    "type_zh": "混沌 行动·攻击",
+    "text_en": "When this hits a hero, create an Exertion token under the attacking and defending heroes' control.\nGo again",
+    "text_zh": "当此牌命中英雄时，在攻击英雄与防御英雄的控制下各创造一个力竭衍生物。\n再动",
+    "pitch": "2",
+    "cost": "3",
+    "power": "4",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/exertion_courier/",
+    "status": "machine-draft"
+  },
+  "inertia_courier__3": {
+    "name_en": "Inertia Courier",
+    "name_zh": "惰性信使",
+    "type_zh": "混沌 行动·攻击",
+    "text_en": "When this hits a hero, create an Inertia token under the attacking and defending heroes' control.\nGo again",
+    "text_zh": "当此牌命中英雄时，在攻击英雄与防御英雄的控制下各创造一个惰性衍生物。\n再动",
+    "pitch": "3",
+    "cost": "4",
+    "power": "4",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/inertia_courier/",
+    "status": "machine-draft"
   }
 }

@@ -1653,5 +1653,31 @@
     "defense": "3",
     "source": "https://cards.fabtcg.com/card/channel_stormgarden/",
     "status": "machine-draft"
+  },
+  "electromagnetic_somersault__1": {
+    "name_en": "Electromagnetic Somersault",
+    "name_zh": "电磁空翻",
+    "type_zh": "闪电 瞬间",
+    "text_en": "Choose up to 2 attack action cards with cost 0 or more on the active chain link. Return them to their owner's hand when the chain link resolves.",
+    "text_zh": "选择当前链环上至多2张费用为0或更高的攻击行动牌。当链环结算时，将它们移回其拥有者的手牌。",
+    "pitch": "1",
+    "cost": "0",
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/electromagnetic_somersault/",
+    "status": "machine-draft"
+  },
+  "electromagnetic_somersault__2": {
+    "name_en": "Electromagnetic Somersault",
+    "name_zh": "电磁空翻",
+    "type_zh": "闪电 瞬间",
+    "text_en": "Choose up to 2 attack action cards with cost 1 or more on the active chain link. Return them to their owner's hand when the chain link resolves.",
+    "text_zh": "选择当前链环上至多2张费用为1或更高的攻击行动牌。当链环结算时，将它们移回其拥有者的手牌。",
+    "pitch": "2",
+    "cost": "0",
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/electromagnetic_somersault/",
+    "status": "machine-draft"
   }
 }

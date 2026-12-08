@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "ancestral_empowerment": {
       "id": "ancestral_empowerment",
@@ -585,6 +585,18 @@
           "cost": "2",
           "power": "4",
           "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "2",
+          "power": "3",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "2",
+          "defense": "3"
         }
       }
     },
@@ -1106,7 +1118,7 @@
       "id": "double_strike",
       "name_zh": "双重打击",
       "name_en": "Double Strike",
-      "type_zh": "Nina 行动·攻击",
+      "type_zh": "忍者 行动·攻击",
       "type_en": "",
       "text_zh": "当双重打击的链环结算时，放逐它。本战斗链中你可以使用它。若如此做，它失去此异能。\n再动",
       "text_en": "When Double Strike's chain link resolves, banish it. You may play it this combat chain. If you do, it loses this ability.\nGo again",
@@ -1999,7 +2011,7 @@
       "id": "lair_of_the_spider",
       "name_zh": "蜘蛛巢穴",
       "name_en": "Lair of the Spider",
-      "type_zh": "刺客·忍者 行动 防御反应·陷阱",
+      "type_zh": "刺客·忍者 防御反应·陷阱",
       "type_en": "",
       "text_zh": "当此牌防御具有再动的攻击时，标记攻击英雄。",
       "text_en": "When this defends an attack with go again, mark the attacking hero.",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "acrid_stench": {
       "id": "acrid_stench",
@@ -268,7 +268,7 @@
       "id": "bone_barrier",
       "name_zh": "骸骨屏障",
       "name_en": "Bone Barrier",
-      "type_zh": "死灵法师 Defence Re行动",
+      "type_zh": "Necromancer 防御反应",
       "type_en": "",
       "text_zh": "当此牌防御时，你可以摧毁一个你控制的盟友或弃置一张盟友牌。若如此做，此牌获得+2{d}。",
       "text_en": "When this defends, you may destroy an ally you control or discard an ally. If you do, this gets +2{d}.",
@@ -565,6 +565,28 @@
         }
       }
     },
+    "clambering_corpses": {
+      "id": "clambering_corpses",
+      "name_zh": "攀爬尸群",
+      "name_en": "Clambering Corpses",
+      "type_zh": "暗影 Necromancer 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击时，你可以弃置一个僵尸。若如此做，此牌获得+3力量和再动。\n当此牌命中英雄时，本回合你的僵尸攻击获得再动。",
+      "text_en": "When this attacks, you may discard a zombie. If you do, this gets +3{p} and go again.\nWhen this hits a hero, your zombie attacks this turn get go again.",
+      "source": "https://cards.fabtcg.com/card/clambering_corpses/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
     "commit_to_corruption": {
       "id": "commit_to_corruption",
       "name_zh": "投身腐化",
@@ -676,6 +698,28 @@
           "cost": "2",
           "power": "3",
           "defense": null
+        }
+      }
+    },
+    "cut_to_shreds": {
+      "id": "cut_to_shreds",
+      "name_zh": "切至粉碎",
+      "name_en": "Cut to Shreds",
+      "type_zh": "Necromancer 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击时，你可以{t}一把你控制的剪刀。若如此做，此牌获得穿透2。",
+      "text_en": "When this attacks, you may {t} a shears you control. If you do, this gets piercing 2.",
+      "source": "https://cards.fabtcg.com/card/cut_to_shreds/",
+      "status": "machine-draft",
+      "keywords": [
+        "Piercing 2"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "3",
+          "power": "7",
+          "defense": "3"
         }
       }
     },
@@ -1008,6 +1052,18 @@
         "Go again"
       ],
       "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "3",
+          "defense": "2"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "2",
+          "defense": "2"
+        },
         "3": {
           "pitch": "3",
           "cost": "1",
@@ -1475,6 +1531,26 @@
         }
       }
     },
+    "morbid_shears": {
+      "id": "morbid_shears",
+      "name_zh": "病态剪刀",
+      "name_en": "Morbid Shears",
+      "type_zh": "Necromancer 武器·Shears （双手）",
+      "type_en": "",
+      "text_zh": "瞬间——支付3点资源，{t}：切你的牌库，然后将顶牌置入你的坟场。\n每回合你第一次命中对手时，你可以重置此牌。若如此做，{t}此牌并摧毁该对手控制的一件装备。",
+      "text_en": "Instant - {r}{r}{r}, {t}: Cut your deck, then put the top card into your graveyard.\nThe first time you hit an opponent each turn, you may {u} this. If you do, {t} this and destroy an equipment they control.",
+      "source": "https://cards.fabtcg.com/card/morbid_shears/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "murderous_rabble": {
       "id": "murderous_rabble",
       "name_zh": "凶恶群氓",
@@ -1671,6 +1747,28 @@
           "cost": "0",
           "power": "1",
           "defense": "2"
+        }
+      }
+    },
+    "otherworldly_ossuary": {
+      "id": "otherworldly_ossuary",
+      "name_zh": "异界骨匣",
+      "name_en": "Otherworldly Ossuary",
+      "type_zh": "暗影 Necromancer 行动",
+      "type_en": "",
+      "text_zh": "在你的放逐区创造一张腐化尸骸。\n再动",
+      "text_en": "Create a Corrupted Corpse in your banished zone.\nGo again",
+      "source": "https://cards.fabtcg.com/card/otherworldly_ossuary/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
         }
       }
     },
@@ -2213,6 +2311,14 @@
           "cost": "0",
           "power": null,
           "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3",
+          "type_zh": "暗影 Necromancer 行动",
+          "text_zh": "你可以将放逐区中的一张牌置入你的坟场。若其为僵尸，你本回合的下一次攻击获得+1力量。\n再动"
         }
       }
     },

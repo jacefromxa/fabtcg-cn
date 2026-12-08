@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "air_of_a_comeback": {
       "id": "air_of_a_comeback",
@@ -186,6 +186,50 @@
         }
       }
     },
+    "cutpurse_generosity": {
+      "id": "cutpurse_generosity",
+      "name_zh": "扒手之慷慨",
+      "name_en": "Cutpurse Generosity",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "每位英雄创造一个金币衍生物。\n每位盗贼英雄可以从另一位英雄处窃取一个衍生物。",
+      "text_en": "Each hero creates a Gold token.\nEach Thief hero may steal a token from another hero.",
+      "source": "https://cards.fabtcg.com/card/cutpurse_generosity/",
+      "status": "machine-draft",
+      "keywords": [
+        "Steal"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "den_of_thieves": {
+      "id": "den_of_thieves",
+      "name_zh": "盗贼巢穴",
+      "name_en": "Den of Thieves",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "每位盗贼英雄可以从另一位英雄处窃取一个衍生物。\n翻开事件牌库顶的一张牌。",
+      "text_en": "Each Thief hero may steal a token from another hero.\nFlip the top card of the event deck.",
+      "source": "https://cards.fabtcg.com/card/den_of_thieves/",
+      "status": "machine-draft",
+      "keywords": [
+        "Steal"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "didnt_see_that_coming": {
       "id": "didnt_see_that_coming",
       "name_zh": "没想到吧",
@@ -246,6 +290,26 @@
         }
       }
     },
+    "eeny_meeny": {
+      "id": "eeny_meeny",
+      "name_zh": "点兵点将",
+      "name_en": "Eeny, Meeny",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "你本回合的下一次攻击获得再动。\n本回合你下一次对你左手边的英雄造成伤害时，获得2点生命。\n本回合你下一次对你右手边的英雄造成伤害时，抽一张牌。",
+      "text_en": "Your next attack this turn gets go again.\nThe next time you deal damage to the hero on your left this turn, gain 2{h}.\nThe next time you deal damage to the hero on your right this turn, draw a card.",
+      "source": "https://cards.fabtcg.com/card/eeny_meeny/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "embody_greatness": {
       "id": "embody_greatness",
       "name_zh": "化身伟业",
@@ -266,15 +330,15 @@
         }
       }
     },
-    "ez_sqeez_bookie_syndicate": {
-      "id": "ez_sqeez_bookie_syndicate",
+    "ezy_sqeez_bookie_syndicate": {
+      "id": "ezy_sqeez_bookie_syndicate",
       "name_zh": "艾兹·斯奎兹·赌徒集团",
-      "name_en": "Ez Sqeez Bookie Syndicate",
+      "name_en": "Ezy Sqeez Bookie Syndicate",
       "type_zh": "",
       "type_en": "Event",
-      "text_zh": "直到回合结束，每当你攻击英雄时，与该英雄下注。胜者创造2个金币衍生物。",
+      "text_zh": "直到回合结束，每当你攻击一位英雄时，与该英雄下注。胜者创造2个金币衍生物。",
       "text_en": "Until end of turn, whenever you attack a hero, wager with them. The winner creates 2 Gold tokens.",
-      "source": "https://cards.fabtcg.com/card/ez_sqeez_bookie_syndicate/",
+      "source": "https://cards.fabtcg.com/card/ezy_sqeez_bookie_syndicate/",
       "status": "machine-draft",
       "keywords": [
         "Wager"
@@ -282,9 +346,9 @@
       "variants": {
         "default": {
           "pitch": null,
-          "cost": "",
-          "power": "",
-          "defense": ""
+          "cost": null,
+          "power": null,
+          "defense": null
         }
       }
     },
@@ -305,6 +369,26 @@
           "cost": "",
           "power": "",
           "defense": ""
+        }
+      }
+    },
+    "flip_the_balance_of_battle": {
+      "id": "flip_the_balance_of_battle",
+      "name_zh": "扭转战局",
+      "name_en": "Flip the Balance of Battle",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "创造一个乱舞衍生物。\n直到回合结束，每当一次武器攻击命中时，该攻击获得再动，且你翻开事件牌库顶的一张牌。",
+      "text_en": "Create a Flurry token.\nUntil end of turn, whenever a weapon attacks hits, it gets go again and you flip the top card of the event deck.",
+      "source": "https://cards.fabtcg.com/card/flip_the_balance_of_battle/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
         }
       }
     },
@@ -347,6 +431,26 @@
           "cost": "",
           "power": "",
           "defense": ""
+        }
+      }
+    },
+    "hit_the_top": {
+      "id": "hit_the_top",
+      "name_zh": "登顶一击",
+      "name_en": "Hit the Top",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "你本回合的下一次攻击获得+1力量、再动，以及“当此牌命中时，翻开事件牌库顶的一张牌。”",
+      "text_en": "Your next attack this turn gets +1{p}, go again, and \"When this hits, flip the top card of the event deck.\"",
+      "source": "https://cards.fabtcg.com/card/hit_the_top/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
         }
       }
     },
@@ -492,6 +596,26 @@
         }
       }
     },
+    "on_the_front_foot": {
+      "id": "on_the_front_foot",
+      "name_zh": "抢占先机",
+      "name_en": "On the Front Foot",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "你本回合的下一次攻击获得再动。\n若这是本回合结算的第一个事件，翻开事件牌库顶的一张牌。",
+      "text_en": "Your next attack this turn gets go again.\nIf this is the first event resolved this turn, flip the top card of the event deck.",
+      "source": "https://cards.fabtcg.com/card/on_the_front_foot/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "pick_yourself_up_off_the_floor": {
       "id": "pick_yourself_up_off_the_floor",
       "name_zh": "振作起来",
@@ -509,6 +633,28 @@
           "cost": "",
           "power": "",
           "defense": ""
+        }
+      }
+    },
+    "pint_with_a_pal": {
+      "id": "pint_with_a_pal",
+      "name_zh": "与友共饮",
+      "name_en": "Pint with a Pal",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "选择一位对手。你们各获得1点生命，观众为你们双方欢呼。",
+      "text_en": "Choose an opponent. You each gain 1{h} and the crowd cheers you both.",
+      "source": "https://cards.fabtcg.com/card/pint_with_a_pal/",
+      "status": "machine-draft",
+      "keywords": [
+        "The Crowd Cheers"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
         }
       }
     },
@@ -575,6 +721,70 @@
         }
       }
     },
+    "regain_momentum": {
+      "id": "regain_momentum",
+      "name_zh": "重振势头",
+      "name_en": "Regain Momentum",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "磨砺你控制的目标武器。\n若你的生命低于一位对手，翻开事件牌库顶的一张牌。",
+      "text_en": "Sharpen target weapon you control.\nIf you have less {h} than an opponent, flip the top card of the event deck.",
+      "source": "https://cards.fabtcg.com/card/regain_momentum/",
+      "status": "machine-draft",
+      "keywords": [
+        "Sharpen"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "reverse_psychology": {
+      "id": "reverse_psychology",
+      "name_zh": "反向心理",
+      "name_en": "Reverse Psychology",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "直到回合结束，每当你攻击一位生命高于你的英雄时，与该英雄下注。胜者失去1点生命。",
+      "text_en": "Until end of turn, whenever you attack a hero with more {h} than you, wager with them. The winner loses 1{h}.",
+      "source": "https://cards.fabtcg.com/card/reverse_psychology/",
+      "status": "machine-draft",
+      "keywords": [
+        "Wager"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "sale_at_the_golden_anvil": {
+      "id": "sale_at_the_golden_anvil",
+      "name_zh": "黄金铁砧特卖",
+      "name_en": "Sale at the Golden Anvil",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "创造一个金币衍生物。\n每位英雄可以摧毁其控制的任意数量金币衍生物，然后从坟场中装备等量的装备。",
+      "text_en": "Create a Gold token.\nEach hero may destroy any number of Gold tokens they control, then equip that many equipment from their graveyard.",
+      "source": "https://cards.fabtcg.com/card/sale_at_the_golden_anvil/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "sanctuary_of_aria": {
       "id": "sanctuary_of_aria",
       "name_zh": "阿瑞亚圣殿",
@@ -592,6 +802,28 @@
           "cost": "",
           "power": "",
           "defense": ""
+        }
+      }
+    },
+    "start_swinging": {
+      "id": "start_swinging",
+      "name_zh": "开打",
+      "name_en": "Start Swinging",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "每位英雄各创造一个剑舞衍生物和一个乱舞衍生物。\n观众为每位英雄欢呼。",
+      "text_en": "Each hero creates a Blade Dance and Flurry token.\nThe crowd cheers each hero.",
+      "source": "https://cards.fabtcg.com/card/start_swinging/",
+      "status": "machine-draft",
+      "keywords": [
+        "The Crowd Cheers"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
         }
       }
     },
@@ -658,6 +890,26 @@
         }
       }
     },
+    "trained_saurian": {
+      "id": "trained_saurian",
+      "name_zh": "训练有素的蜥人",
+      "name_en": "Trained Saurian",
+      "type_zh": "",
+      "type_en": "Event - Ally",
+      "text_zh": "此牌在你的控制下进入竞技场。\n在你的行动阶段开始时，此牌攻击每位生命高于你的对手英雄。\n当此牌命中英雄时，摧毁其军械库中的一张牌。",
+      "text_en": "This enters the arena under your control.\nAt the start of your action phase, this attacks each opposing hero with more {h} than you.\nWhen this hits a hero, destroy a card in their arsenal.",
+      "source": "https://cards.fabtcg.com/card/trained_saurian/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": "4",
+          "defense": null
+        }
+      }
+    },
     "treasure_island": {
       "id": "treasure_island",
       "name_zh": "宝藏之岛",
@@ -698,6 +950,90 @@
         }
       }
     },
+    "unleash_pandemonium": {
+      "id": "unleash_pandemonium",
+      "name_zh": "释放混沌",
+      "name_en": "Unleash Pandemonium",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "翻开事件牌库顶的3张牌。",
+      "text_en": "Flip the top 3 cards of the event deck.",
+      "source": "https://cards.fabtcg.com/card/unleash_pandemonium/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "visit_blades_edge": {
+      "id": "visit_blades_edge",
+      "name_zh": "造访刃锋",
+      "name_en": "Visit Blade's Edge",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "磨砺你控制的目标武器。\n本回合你的下一次武器攻击的启动费用减少1点资源。",
+      "text_en": "Sharpen target weapon you control.\nYour next weapon attack this turn costs {r} less to activate.",
+      "source": "https://cards.fabtcg.com/card/visit_blades_edge/",
+      "status": "machine-draft",
+      "keywords": [
+        "Sharpen"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "visit_smelters_point": {
+      "id": "visit_smelters_point",
+      "name_zh": "造访熔炉角",
+      "name_en": "Visit Smelter's Point",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "磨砺你控制的目标武器。\n若这是本回合结算的第一个事件，翻开事件牌库顶的一张牌。",
+      "text_en": "Sharpen target weapon you control.\nIf this is the first event resolved this turn, flip the top card of the event deck.",
+      "source": "https://cards.fabtcg.com/card/visit_smelters_point/",
+      "status": "machine-draft",
+      "keywords": [
+        "Sharpen"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "visit_the_crystal_ball": {
+      "id": "visit_the_crystal_ball",
+      "name_zh": "造访水晶球",
+      "name_en": "Visit the Crystal Ball",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "查看事件牌库顶的3张牌。将它们以任意顺序放回。\n翻开事件牌库顶的一张牌。",
+      "text_en": "Look at the top 3 cards of the event deck. Put them back in any order.\nFlip the top card of the event deck.",
+      "source": "https://cards.fabtcg.com/card/visit_the_crystal_ball/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "visit_the_winner_takes_all": {
       "id": "visit_the_winner_takes_all",
       "name_zh": "拜访赢家通吃",
@@ -715,6 +1051,28 @@
           "cost": "",
           "power": "",
           "defense": ""
+        }
+      }
+    },
+    "windmill_spin": {
+      "id": "windmill_spin",
+      "name_zh": "风车回旋",
+      "name_en": "Windmill Spin",
+      "type_zh": "",
+      "type_en": "Event",
+      "text_zh": "本回合你的下一次武器攻击以所有合法目标为目标。\n直到回合结束，每当你攻击一位英雄时，与该英雄下注。胜者创造一个金币衍生物。",
+      "text_en": "Your next weapon attack this turn targets all legal targets.\nUntil end of turn, whenever you attack a hero, wager with them. The winner creates a Gold token.",
+      "source": "https://cards.fabtcg.com/card/windmill_spin/",
+      "status": "machine-draft",
+      "keywords": [
+        "Wager"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
         }
       }
     }

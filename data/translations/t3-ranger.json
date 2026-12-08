@@ -2819,5 +2819,57 @@
     "defense": "3",
     "source": "https://cards.fabtcg.com/card/max_tension_shot/",
     "status": "machine-draft"
+  },
+  "eidetic_endpoint__1": {
+    "name_en": "Eidetic Endpoint",
+    "name_zh": "过目不忘终点",
+    "type_zh": "混沌 游侠 行动·箭矢 攻击",
+    "text_en": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\nGo again",
+    "text_zh": "当此牌被正面朝上放入你的军械库时，将所有军械库中的所有牌转为正面朝上。\n再动",
+    "pitch": "1",
+    "cost": "1",
+    "power": "4",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/eidetic_endpoint/",
+    "status": "machine-draft"
+  },
+  "eidetic_endpoint__2": {
+    "name_en": "Eidetic Endpoint",
+    "name_zh": "过目不忘终点",
+    "type_zh": "混沌 游侠 行动·箭矢 攻击",
+    "text_en": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\nGo again",
+    "text_zh": "当此牌被正面朝上放入你的军械库时，将所有军械库中的所有牌转为正面朝上。\n再动",
+    "pitch": "2",
+    "cost": "1",
+    "power": "3",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/eidetic_endpoint/",
+    "status": "machine-draft"
+  },
+  "eidetic_endpoint__3": {
+    "name_en": "Eidetic Endpoint",
+    "name_zh": "过目不忘终点",
+    "type_zh": "混沌 游侠 行动·箭矢 攻击",
+    "text_en": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\nGo again",
+    "text_zh": "当此牌被正面朝上放入你的军械库时，将所有军械库中的所有牌转为正面朝上。\n再动",
+    "pitch": "3",
+    "cost": "1",
+    "power": "2",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/eidetic_endpoint/",
+    "status": "machine-draft"
+  },
+  "incubator_implanter__1": {
+    "name_en": "Incubator Implanter",
+    "name_zh": "孵化器植入器",
+    "type_zh": "游侠 行动·箭矢 攻击",
+    "text_en": "When this attacks a hero, if they are infected with Bloodrot Pox, this gets \"When this hits a hero, for the rest of the game, at the beginning of their end phase, create a Bloodrot Pox token under their control.\"",
+    "text_zh": "当此牌攻击英雄时，若该英雄受血腐疫病感染，此牌获得“当此牌命中英雄时，在游戏的剩余时间内，在该英雄的结束阶段开始时，在其控制下创造一个血腐疫病衍生物。”",
+    "pitch": "1",
+    "cost": "1",
+    "power": "3",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/incubator_implanter/",
+    "status": "machine-draft"
   }
 }

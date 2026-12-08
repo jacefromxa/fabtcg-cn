@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "aether_slash": {
       "id": "aether_slash",
@@ -4895,7 +4895,7 @@
       "id": "vaporize_shock",
       "name_zh": "汽化冲击",
       "name_en": "Vaporize // Shock",
-      "type_zh": "符文剑士 瞬间·闪电 Instant",
+      "type_zh": "符文剑士 瞬间 // 闪电 瞬间",
       "type_en": "",
       "text_zh": "凝合\n摧毁一个费用为X或更低的光环永久物和/或至多X个光环衍生物，X为本回合你对对手英雄造成的奥术伤害总量。\n//\n对任意目标造成1点奥术伤害。",
       "text_en": "Meld\nDestroy an aura permanent with cost X or less and/or up to X aura tokens, where X is the total arcane damage you've dealt to opposing heroes this turn.\n//\nDeal 1 arcane damage to any target.",

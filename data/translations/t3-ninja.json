@@ -938,7 +938,7 @@
   "double_strike__1": {
     "name_en": "Double Strike",
     "name_zh": "双重打击",
-    "type_zh": "Nina 行动·攻击",
+    "type_zh": "忍者 行动·攻击",
     "text_en": "When Double Strike's chain link resolves, banish it. You may play it this combat chain. If you do, it loses this ability.\nGo again",
     "text_zh": "当双重打击的链环结算时，放逐它。本战斗链中你可以使用它。若如此做，它失去此异能。\n再动",
     "pitch": "1",
@@ -1744,7 +1744,7 @@
   "lair_of_the_spider__1": {
     "name_en": "Lair of the Spider",
     "name_zh": "蜘蛛巢穴",
-    "type_zh": "刺客·忍者 行动 防御反应·陷阱",
+    "type_zh": "刺客·忍者 防御反应·陷阱",
     "text_en": "When this defends an attack with go again, mark the attacking hero.",
     "text_zh": "当此牌防御具有再动的攻击时，标记攻击英雄。",
     "pitch": "1",
@@ -3876,6 +3876,32 @@
     "power": "1",
     "defense": "2",
     "source": "https://cards.fabtcg.com/card/wind_slicer/",
+    "status": "machine-draft"
+  },
+  "bonds_of_ancestry__2": {
+    "name_en": "Bonds of Ancestry",
+    "name_zh": "先祖纽带",
+    "type_zh": "忍者 行动·攻击",
+    "text_en": "Combo - If a card with Gustwave in its name was the last attack this combat chain, this costs {r}{r} less to play, and gets go again and \"When this attacks, you may banish a card with combo from your graveyard. If you do, search your deck for a card with the same name, banish it, then shuffle. You may play it this combat chain.\"",
+    "text_zh": "连击——若一张名称中含有阵风波的牌是本战斗链的最后一次攻击，此牌的使用费用减少2点资源，并获得再动，以及“当此牌攻击时，你可以放逐你坟场中一张具有连击的牌。若如此做，从你的牌库中搜寻一张同名的牌，放逐它，然后洗牌。本战斗链中你可以使用它。”",
+    "pitch": "2",
+    "cost": "2",
+    "power": "3",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/bonds_of_ancestry/",
+    "status": "machine-draft"
+  },
+  "bonds_of_ancestry__3": {
+    "name_en": "Bonds of Ancestry",
+    "name_zh": "先祖纽带",
+    "type_zh": "忍者 行动·攻击",
+    "text_en": "Combo - If a card with Gustwave in its name was the last attack this combat chain, this costs {r}{r} less to play, and gets go again and \"When this attacks, you may banish a card with combo from your graveyard. If you do, search your deck for a card with the same name, banish it, then shuffle. You may play it this combat chain.\"",
+    "text_zh": "连击——若一张名称中含有阵风波的牌是本战斗链的最后一次攻击，此牌的使用费用减少2点资源，并获得再动，以及“当此牌攻击时，你可以放逐你坟场中一张具有连击的牌。若如此做，从你的牌库中搜寻一张同名的牌，放逐它，然后洗牌。本战斗链中你可以使用它。”",
+    "pitch": "3",
+    "cost": "2",
+    "power": "2",
+    "defense": "3",
+    "source": "https://cards.fabtcg.com/card/bonds_of_ancestry/",
     "status": "machine-draft"
   }
 }

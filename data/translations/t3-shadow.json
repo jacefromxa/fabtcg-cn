@@ -1598,5 +1598,18 @@
     "defense": null,
     "source": "https://cards.fabtcg.com/card/soul_of_existence/",
     "status": "machine-draft"
+  },
+  "soul_of_existence__4": {
+    "name_en": "Soul of Existence",
+    "name_zh": "存在之魂",
+    "type_zh": "暗影 资源·宝石",
+    "text_en": "Legendary\nWhen this is pitched, lose 1{h}.",
+    "text_zh": "传奇\n当此牌被投入资源时，失去1{h}。",
+    "pitch": "4",
+    "cost": null,
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/soul_of_existence/",
+    "status": "machine-draft"
   }
 }

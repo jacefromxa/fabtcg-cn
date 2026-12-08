@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "amulet_of_lightning": {
       "id": "amulet_of_lightning",
@@ -541,6 +541,20 @@
       "status": "machine-draft",
       "keywords": [],
       "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": null,
+          "defense": null,
+          "text_zh": "选择当前链环上至多2张费用为0或更高的攻击行动牌。当链环结算时，将它们移回其拥有者的手牌。"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": null,
+          "defense": null,
+          "text_zh": "选择当前链环上至多2张费用为1或更高的攻击行动牌。当链环结算时，将它们移回其拥有者的手牌。"
+        },
         "3": {
           "pitch": "3",
           "cost": "0",

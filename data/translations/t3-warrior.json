@@ -1432,7 +1432,7 @@
   "den_of_the_spider__1": {
     "name_en": "Den of the Spider",
     "name_zh": "蜘蛛巢窟",
-    "type_zh": "刺客·战士 行动 防御反应·陷阱",
+    "type_zh": "刺客·战士 防御反应·陷阱",
     "text_en": "When this defends an attack with {p} greater than its base, mark the attacking hero.",
     "text_zh": "当此牌防御力量大于其基础的攻击时，标记攻击英雄。",
     "pitch": "1",
@@ -4110,7 +4110,7 @@
   "sharpened_senses__2": {
     "name_en": "Sharpened Senses",
     "name_zh": "敏锐感知",
-    "type_zh": "Warior 行动·光环",
+    "type_zh": "战士 行动·光环",
     "text_en": "Go again\nYour weapon attacks get +1{p}. If their {p} is greater than twice their base, they get go again.\nAt the beginning of your end phase, destroy this.",
     "text_zh": "再动\n你的武器攻击获得+1力量。若其力量大于其基础的两倍，它们获得再动。\n在你的结束阶段开始时，摧毁此牌。",
     "pitch": "2",

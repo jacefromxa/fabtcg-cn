@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "amplifying_arrow": {
       "id": "amplifying_arrow",
@@ -755,6 +755,40 @@
         }
       }
     },
+    "eidetic_endpoint": {
+      "id": "eidetic_endpoint",
+      "name_zh": "过目不忘终点",
+      "name_en": "Eidetic Endpoint",
+      "type_zh": "混沌 游侠 行动·箭矢 攻击",
+      "type_en": "",
+      "text_zh": "当此牌被正面朝上放入你的军械库时，将所有军械库中的所有牌转为正面朝上。\n再动",
+      "text_en": "When this is put face-up into your arsenal, turn all cards in all arsenals face-up.\nGo again",
+      "source": "https://cards.fabtcg.com/card/eidetic_endpoint/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "4",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "3",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "2",
+          "defense": "3"
+        }
+      }
+    },
     "endless_arrow": {
       "id": "endless_arrow",
       "name_zh": "无尽箭矢",
@@ -1400,6 +1434,26 @@
           "power": null,
           "defense": "2",
           "text_zh": "你本回合的下一次箭矢攻击获得+1力量，以及“此链环中防御反应不能从手牌使用。”\n再动"
+        }
+      }
+    },
+    "incubator_implanter": {
+      "id": "incubator_implanter",
+      "name_zh": "孵化器植入器",
+      "name_en": "Incubator Implanter",
+      "type_zh": "游侠 行动·箭矢 攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击英雄时，若该英雄受血腐疫病感染，此牌获得“当此牌命中英雄时，在游戏的剩余时间内，在该英雄的结束阶段开始时，在其控制下创造一个血腐疫病衍生物。”",
+      "text_en": "When this attacks a hero, if they are infected with Bloodrot Pox, this gets \"When this hits a hero, for the rest of the game, at the beginning of their end phase, create a Bloodrot Pox token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/incubator_implanter/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "3",
+          "defense": "3"
         }
       }
     },

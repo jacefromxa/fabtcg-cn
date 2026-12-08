@@ -223,6 +223,34 @@
     "source": "https://cards.fabtcg.com/card/baalghor_omen_of_the_end/",
     "status": "machine-draft"
   },
+  "babaza": {
+    "name_zh": "巴巴扎",
+    "name_en": "Babaza",
+    "type_zh": "",
+    "type_en": "Brute Hero - Young",
+    "text_zh": "瞬间——{t}：选择其一。仅当本回合你捶胸过时才能启动此异能；\n\n创造一个敏捷衍生物。\n\n创造一个力量衍生物。\n\n威吓目标英雄。",
+    "text_en": "Instant - {t}: Choose 1. Activate this only if you've beaten chest this turn;\n\n\nCreate an Agility token.\n\n\nCreate a Might token.\n\n\nIntimidate target hero.",
+    "pitch": null,
+    "cost": null,
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/babaza/",
+    "status": "machine-draft"
+  },
+  "babaza_bloodbeat_heartfather": {
+    "name_zh": "巴巴扎·血拍之父",
+    "name_en": "Babaza, Bloodbeat Heartfather",
+    "type_zh": "",
+    "type_en": "Brute Hero",
+    "text_zh": "瞬间——{t}：选择其一。仅当本回合你捶胸过时才能启动此异能；\n\n创造一个敏捷衍生物。\n\n创造一个力量衍生物。\n\n威吓目标英雄。",
+    "text_en": "Instant - {t}: Choose 1. Activate this only if you've beaten chest this turn;\n\n\nCreate an Agility token.\n\n\nCreate a Might token.\n\n\nIntimidate target hero.",
+    "pitch": null,
+    "cost": null,
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/babaza_bloodbeat_heartfather/",
+    "status": "machine-draft"
+  },
   "benji_the_piercing_wind": {
     "name_zh": "本吉·穿透之风",
     "name_en": "Benji, the Piercing Wind",
@@ -2293,6 +2321,34 @@
     "power": null,
     "defense": null,
     "source": "https://cards.fabtcg.com/card/zen_tamer_of_purpose/",
+    "status": "machine-draft"
+  },
+  "zuul": {
+    "name_zh": "祖尔",
+    "name_en": "Zuul",
+    "type_zh": "",
+    "type_en": "Brute Hero - Young",
+    "text_zh": "你控制的棒攻击若具有6点或更多{p}，获得再动。\n瞬间——{t}：创造一个力量衍生物。仅当本回合你用棒命中过时才能启动此异能。",
+    "text_en": "Your club attacks with 6 or more {p} get go again.\nInstant - {t}: Create a Might token. Activate this only if you've hit with a club this turn.",
+    "pitch": null,
+    "cost": null,
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/zuul/",
+    "status": "machine-draft"
+  },
+  "zuul_clubcaste": {
+    "name_zh": "祖尔·棒之种姓",
+    "name_en": "Zuul, Clubcaste",
+    "type_zh": "",
+    "type_en": "Brute Hero",
+    "text_zh": "你控制的棒攻击若具有6点或更多{p}，获得再动。\n瞬间——{t}：创造一个力量衍生物。仅当本回合你用棒命中过时才能启动此异能。",
+    "text_en": "Your club attacks with 6 or more {p} get go again.\nInstant - {t}: Create a Might token. Activate this only if you've hit with a club this turn.",
+    "pitch": null,
+    "cost": null,
+    "power": null,
+    "defense": null,
+    "source": "https://cards.fabtcg.com/card/zuul_clubcaste/",
     "status": "machine-draft"
   },
   "zyggy": {

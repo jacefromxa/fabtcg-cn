@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "achilles_accelerator": {
       "id": "achilles_accelerator",
@@ -44,6 +44,28 @@
           "cost": null,
           "power": null,
           "defense": "1"
+        }
+      }
+    },
+    "adaptive_cadaver": {
+      "id": "adaptive_cadaver",
+      "name_zh": "自适应尸骸",
+      "name_en": "Adaptive Cadaver",
+      "type_zh": "Necromancer 装备·瞬间",
+      "type_en": "",
+      "text_zh": "装备此牌。\n模块化\n瞬间——摧毁此牌：防止本回合接下来将对你造成的3点伤害。",
+      "text_en": "Equip this.\nModular\nInstant - Destroy this: Prevent the next 3 damage that would be dealt to you this turn.",
+      "source": "https://cards.fabtcg.com/card/adaptive_cadaver/",
+      "status": "machine-draft",
+      "keywords": [
+        "Modular"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "3",
+          "power": null,
+          "defense": null
         }
       }
     },
@@ -1049,6 +1071,28 @@
         }
       }
     },
+    "bounty_brim": {
+      "id": "bounty_brim",
+      "name_zh": "赏金帽檐",
+      "name_en": "Bounty Brim",
+      "type_zh": "刺客 装备·头部",
+      "type_en": "",
+      "text_zh": "行动——摧毁此牌：直到回合结束，每当你完成一份契约时，创造一个银币衍生物。仅当你是阿拉克尼时才能启动此异能。再动\n刃碎",
+      "text_en": "Action - Destroy this: Until end of turn, whenever you complete a contract, create a Silver token. Activate this only if you are Arakni. Go again\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/bounty_brim/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
     "bracers_of_bellonas_grace": {
       "id": "bracers_of_bellonas_grace",
       "name_zh": "贝洛娜恩典护腕",
@@ -1062,6 +1106,28 @@
       "keywords": [
         "Charge",
         "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "brainwave_reformer": {
+      "id": "brainwave_reformer",
+      "name_zh": "脑波重构器",
+      "name_en": "Brainwave Reformer",
+      "type_zh": "混沌 机械师 装备·头部",
+      "type_en": "",
+      "text_zh": "瞬间——摧毁此牌：翻面你的英雄。\n淬炼",
+      "text_en": "Instant - Destroy this: Flip your hero.\nTemper",
+      "source": "https://cards.fabtcg.com/card/brainwave_reformer/",
+      "status": "machine-draft",
+      "keywords": [
+        "Temper"
       ],
       "variants": {
         "default": {
@@ -1238,6 +1304,28 @@
       "status": "machine-draft",
       "keywords": [
         "Temper"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
+    "cadaver_handlers": {
+      "id": "cadaver_handlers",
+      "name_zh": "尸骸处理者",
+      "name_en": "Cadaver Handlers",
+      "type_zh": "刺客 装备·手臂",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n攻击反应——摧毁此牌：防御目标刺客攻击的牌在此链环中获得-1防御。仅当防御英雄受感染时才能启动此异能。\n战痕",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nAttack Reaction - Destroy this: Cards defending target Assassin attack get -1{d} this chain link. Activate this only if the defending hero is infected.\nBattleworn",
+      "source": "https://cards.fabtcg.com/card/cadaver_handlers/",
+      "status": "machine-draft",
+      "keywords": [
+        "Battleworn"
       ],
       "variants": {
         "default": {
@@ -1605,6 +1693,26 @@
           "cost": null,
           "power": null,
           "defense": null
+        }
+      }
+    },
+    "cogwerx_gyrostriders": {
+      "id": "cogwerx_gyrostriders",
+      "name_zh": "齿轮工坊旋翼步靴",
+      "name_en": "Cogwerx Gyrostriders",
+      "type_zh": "机械师·游侠 装备·腿部",
+      "type_en": "",
+      "text_zh": "在你的结束阶段期间，此牌不能重置。\n瞬间——{t}：重置你的英雄。\n瞬间——摧毁此牌：本回合你从军械库中使用的下一张攻击行动牌获得再动。仅当本回合你尚未启动过此牌时才能启动此异能。",
+      "text_en": "This can't be untapped during your end phase.\nInstant - {t}: {u} your hero.\nInstant - Destroy this: The next attack action card you play from arsenal this turn gets go again. Activate this only if you haven't activated this card this turn.",
+      "source": "https://cards.fabtcg.com/card/cogwerx_gyrostriders/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
         }
       }
     },
@@ -2167,6 +2275,28 @@
         }
       }
     },
+    "deaths_door_knocker": {
+      "id": "deaths_door_knocker",
+      "name_zh": "死门叩击者",
+      "name_en": "Death's Door Knocker",
+      "type_zh": "Necromancer 行动 装备·手臂",
+      "type_en": "",
+      "text_zh": "装备此牌。\n行动——摧毁此牌：你本回合的下一次攻击获得+3力量。再动\n战痕",
+      "text_en": "Equip this.\nAction - Destroy this: Your next attack this turn gets +3{p}. Go again\nBattleworn",
+      "source": "https://cards.fabtcg.com/card/deaths_door_knocker/",
+      "status": "machine-draft",
+      "keywords": [
+        "Battleworn"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "3",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
     "diadem_of_dreamstate": {
       "id": "diadem_of_dreamstate",
       "name_zh": "梦境头饰",
@@ -2316,6 +2446,28 @@
           "cost": null,
           "power": null,
           "defense": "1"
+        }
+      }
+    },
+    "drop_dead_bodice": {
+      "id": "drop_dead_bodice",
+      "name_zh": "暴毙胸衣",
+      "name_en": "Drop Dead Bodice",
+      "type_zh": "暗影 Necromancer 装备·胸部",
+      "type_en": "",
+      "text_zh": "瞬间——摧毁此牌：直到回合结束，每当一个僵尸被置入你的坟场时，获得{r}。\n奥术屏障1",
+      "text_en": "Instant - Destroy this: Until end of turn, whenever a zombie is put into your graveyard, gain {r}.\nArcane Barrier 1",
+      "source": "https://cards.fabtcg.com/card/drop_dead_bodice/",
+      "status": "machine-draft",
+      "keywords": [
+        "Arcane Barrier 1"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
         }
       }
     },
@@ -5005,6 +5157,28 @@
         }
       }
     },
+    "hemlock_heels": {
+      "id": "hemlock_heels",
+      "name_zh": "毒芹高跟",
+      "name_en": "Hemlock Heels",
+      "type_zh": "Necromancer 行动 装备·腿部",
+      "type_en": "",
+      "text_zh": "装备此牌。\n行动——摧毁此牌：你本回合的攻击获得支配。再动\n战痕",
+      "text_en": "Equip this.\nAction - Destroy this: Your attacks this turn get dominate. Go again\nBattleworn",
+      "source": "https://cards.fabtcg.com/card/hemlock_heels/",
+      "status": "machine-draft",
+      "keywords": [
+        "Battleworn"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "3",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
     "hex_gauntlet": {
       "id": "hex_gauntlet",
       "name_zh": "咒厄护手",
@@ -5393,6 +5567,28 @@
           "cost": null,
           "power": null,
           "defense": "2"
+        }
+      }
+    },
+    "isolation_vestment": {
+      "id": "isolation_vestment",
+      "name_zh": "隔离法衣",
+      "name_en": "Isolation Vestment",
+      "type_zh": "刺客 装备·胸部",
+      "type_en": "",
+      "text_zh": "行动——摧毁此牌：本回合，以受感染英雄为目标的刺客攻击行动牌的使用费用减少1点资源。再动\n刃碎",
+      "text_en": "Action - Destroy this: Assassin attack action cards that target an infected hero cost you {r} less to play this turn. Go again\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/isolation_vestment/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
         }
       }
     },
@@ -5875,6 +6071,26 @@
         }
       }
     },
+    "mask_of_one_million_eyes": {
+      "id": "mask_of_one_million_eyes",
+      "name_zh": "千眼面具",
+      "name_en": "Mask of One Million Eyes",
+      "type_zh": "刺客 装备·头部",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n攻击反应——摧毁此牌：抽一张牌，然后将你手牌中的一张牌置于你的牌库底。",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nAttack Reaction - Destroy this: Draw a card, then put a card from your hand on the bottom of your deck.",
+      "source": "https://cards.fabtcg.com/card/mask_of_one_million_eyes/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
     "mask_of_perdition": {
       "id": "mask_of_perdition",
       "name_zh": "毁灭面具",
@@ -6248,6 +6464,28 @@
         }
       }
     },
+    "murder_sprees": {
+      "id": "murder_sprees",
+      "name_zh": "连环谋杀",
+      "name_en": "Murder Sprees",
+      "type_zh": "刺客 装备·腿部",
+      "type_en": "",
+      "text_zh": "行动——摧毁此牌：本回合你下一次完成契约时，获得1个行动点。再动\n刃碎",
+      "text_en": "Action - Destroy this: The next time you complete a contract this turn, gain an action point. Go again\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/murder_sprees/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
     "new_horizon": {
       "id": "new_horizon",
       "name_zh": "新地平线",
@@ -6405,7 +6643,7 @@
       "id": "parry_blade",
       "name_zh": "格挡剑",
       "name_en": "Parry Blade",
-      "type_zh": "Warror 武器 装备·剑 （单手）",
+      "type_zh": "战士 武器 装备·剑 （单手）",
       "type_en": "",
       "text_zh": "每回合一次行动——支付1点资源：攻击\n当防御武器攻击时，此牌获得+2防御。\n刃碎",
       "text_en": "Once per Turn Action - {r}: Attack\nThis gets +2{d} while defending a weapon attack.\nBlade Break",
@@ -6549,6 +6787,26 @@
         }
       }
     },
+    "phial_of_calamity": {
+      "id": "phial_of_calamity",
+      "name_zh": "灾祸药瓶",
+      "name_en": "Phial of Calamity",
+      "type_zh": "刺客 装备·副手",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n攻击反应——支付1点资源，摧毁此牌：直到回合结束，目标匕首获得“当此牌命中英雄时，在其控制下创造一个虚弱、惰性或血腐疫病衍生物。”",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nAttack Reaction - {r}, destroy this: Until end of turn, target dagger gets \"When this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/phial_of_calamity/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "pillar_of_unity": {
       "id": "pillar_of_unity",
       "name_zh": "团结支柱",
@@ -6589,6 +6847,48 @@
           "cost": "",
           "power": "",
           "defense": ""
+        }
+      }
+    },
+    "plague_mask": {
+      "id": "plague_mask",
+      "name_zh": "疫病面具",
+      "name_en": "Plague Mask",
+      "type_zh": "刺客 装备·头部",
+      "type_en": "",
+      "text_zh": "瞬间——摧毁此牌：本回合不能在你的控制下创造疾病衍生物。\n刃碎",
+      "text_en": "Instant - Destroy this: Disease tokens can't be created under your control this turn.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/plague_mask/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "plaguewardens_wraps": {
+      "id": "plaguewardens_wraps",
+      "name_zh": "疫病守卫裹腕",
+      "name_en": "Plaguewarden's Wraps",
+      "type_zh": "刺客 装备·手臂",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n攻击反应——摧毁此牌：目标刺客攻击行动牌获得“当此牌命中英雄时，将一个你控制的疾病交给该英雄。”",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nAttack Reaction - Destroy this: Target Assassin attack action card gets \"When this hits a hero, give them a disease you control.\"",
+      "source": "https://cards.fabtcg.com/card/plaguewardens_wraps/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
         }
       }
     },
@@ -7013,6 +7313,28 @@
           "cost": null,
           "power": null,
           "defense": "2"
+        }
+      }
+    },
+    "quickdigit_assemblers": {
+      "id": "quickdigit_assemblers",
+      "name_zh": "疾指装配工",
+      "name_en": "Quickdigit Assemblers",
+      "type_zh": "机械师 装备·手臂",
+      "type_en": "",
+      "text_zh": "当此牌防御时，你可以将手牌中一张费用为0的物品放入竞技场。若如此做，此牌获得+1防御。\n刃碎",
+      "text_en": "When this defends, you may put an item with cost 0 from your hand into the arena. If you do, this gets +1{d}.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/quickdigit_assemblers/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
         }
       }
     },
@@ -7720,6 +8042,26 @@
         }
       }
     },
+    "scouting_cloak": {
+      "id": "scouting_cloak",
+      "name_zh": "侦察斗篷",
+      "name_en": "Scouting Cloak",
+      "type_zh": "刺客 装备·胸部",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n攻击反应——摧毁此牌：直到回合结束，每当你完成契约时，获得1点生命。",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nAttack Reaction - Destroy this: Until end of turn, whenever you complete a contract, gain 1{h}.",
+      "source": "https://cards.fabtcg.com/card/scouting_cloak/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
     "scowling_flesh_bag": {
       "id": "scowling_flesh_bag",
       "name_zh": "狰狞肉袋",
@@ -7806,6 +8148,28 @@
           "cost": null,
           "power": null,
           "defense": "3"
+        }
+      }
+    },
+    "second_salvos": {
+      "id": "second_salvos",
+      "name_zh": "第二波齐射",
+      "name_en": "Second Salvos",
+      "type_zh": "刺客 装备·腿部",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n瞬间——摧毁此牌：重置你的英雄。\n刃碎",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nInstant - Destroy this: {u} your hero.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/second_salvos/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
         }
       }
     },
@@ -8180,6 +8544,28 @@
           "cost": null,
           "power": null,
           "defense": "0"
+        }
+      }
+    },
+    "skull_candy": {
+      "id": "skull_candy",
+      "name_zh": "颅骨糖",
+      "name_en": "Skull Candy",
+      "type_zh": "Necromancer 行动 装备·头部",
+      "type_en": "",
+      "text_zh": "装备此牌。\n行动——摧毁此牌：目标英雄弃一张牌。再动\n战痕",
+      "text_en": "Equip this.\nAction - Destroy this: Target hero discards a card. Go again\nBattleworn",
+      "source": "https://cards.fabtcg.com/card/skull_candy/",
+      "status": "machine-draft",
+      "keywords": [
+        "Battleworn"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "3",
+          "power": null,
+          "defense": "2"
         }
       }
     },
@@ -8793,6 +9179,48 @@
         }
       }
     },
+    "step_overs": {
+      "id": "step_overs",
+      "name_zh": "跨步闪避",
+      "name_en": "Step Overs",
+      "type_zh": "刺客 装备·腿部",
+      "type_en": "",
+      "text_zh": "当此牌在你的坟场中时，在你的回合开始时，你可以摧毁你控制的2个银币。若如此做，装备此牌。\n攻击反应——摧毁此牌：目标刺客攻击行动牌获得再动。仅当防御英雄在此链环中使用过防御反应牌时才能启动此异能。",
+      "text_en": "While this is in your graveyard, at the start of your turn, you may destroy 2 Silver you control. If you do, equip this.\nAttack Reaction - Destroy this: Target Assassin attack action card gets go again. Activate this only if the defending hero has played a defense reaction this chain link.",
+      "source": "https://cards.fabtcg.com/card/step_overs/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
+    "stimtek_vest": {
+      "id": "stimtek_vest",
+      "name_zh": "刺激科技背心",
+      "name_en": "Stimtek Vest",
+      "type_zh": "刺客 装备·胸部",
+      "type_en": "",
+      "text_zh": "当你完成契约时，若你是乌祖里，你可以摧毁此牌。若如此做，获得{r}{r}。\n刃碎",
+      "text_en": "When you complete a contract, if you are Uzuri, you may destroy this. If you do, gain {r}{r}.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/stimtek_vest/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
     "stonewall_impasse": {
       "id": "stonewall_impasse",
       "name_zh": "石墙僵局",
@@ -8904,6 +9332,50 @@
         }
       }
     },
+    "sugar_casket": {
+      "id": "sugar_casket",
+      "name_zh": "糖果棺",
+      "name_en": "Sugar Casket",
+      "type_zh": "Necromancer 行动 装备·胸部",
+      "type_en": "",
+      "text_zh": "装备此牌。\n行动——摧毁此牌：获得{r}{r}{r}。再动\n战痕",
+      "text_en": "Equip this.\nAction - Destroy this: Gain {r}{r}{r}. Go again\nBattleworn",
+      "source": "https://cards.fabtcg.com/card/sugar_casket/",
+      "status": "machine-draft",
+      "keywords": [
+        "Battleworn"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "3",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "surgical_gloves": {
+      "id": "surgical_gloves",
+      "name_zh": "手术手套",
+      "name_en": "Surgical Gloves",
+      "type_zh": "刺客 装备·手臂",
+      "type_en": "",
+      "text_zh": "瞬间——治愈一个由对手控制的疾病：该对手控制的目标攻击获得-1力量。在结束阶段开始时摧毁此牌。\n奥术屏障1",
+      "text_en": "Instant - Cure a disease an opponent controls: Target attack they control gets -1{p}. Destroy this at the beginning of the end phase.\nArcane Barrier 1",
+      "source": "https://cards.fabtcg.com/card/surgical_gloves/",
+      "status": "machine-draft",
+      "keywords": [
+        "Arcane Barrier 1"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
     "sutcliffes_suede_hides": {
       "id": "sutcliffes_suede_hides",
       "name_zh": "萨特克利夫麂皮",
@@ -8943,6 +9415,28 @@
           "cost": null,
           "power": null,
           "defense": "1"
+        }
+      }
+    },
+    "syncopated_heart_pump": {
+      "id": "syncopated_heart_pump",
+      "name_zh": "节律心泵",
+      "name_en": "Syncopated Heart Pump",
+      "type_zh": "混沌 机械师 装备·胸部",
+      "type_en": "",
+      "text_zh": "瞬间——{t}：直到回合结束，每当有1张或更多牌从对手的牌库中被放逐时，获得{r}。在结束阶段开始时摧毁此牌。\n奥术屏障1",
+      "text_en": "Instant - {t}: Until end of turn, whenever 1 or more cards are banished from an opponent's deck, gain {r}. At the beginning of the end phase, destroy this.\nArcane Barrier 1",
+      "source": "https://cards.fabtcg.com/card/syncopated_heart_pump/",
+      "status": "machine-draft",
+      "keywords": [
+        "Arcane Barrier 1"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
         }
       }
     },
@@ -9404,6 +9898,90 @@
           "cost": null,
           "power": null,
           "defense": "1"
+        }
+      }
+    },
+    "tourney_blade_plate": {
+      "id": "tourney_blade_plate",
+      "name_zh": "比武刃甲",
+      "name_en": "Tourney Blade Plate",
+      "type_zh": "",
+      "type_en": "Event Equipment - Chest",
+      "text_zh": "若能够则装备此牌。否则，翻开事件牌库顶的一张牌。\n行动——摧毁此牌：本回合你启动武器攻击的费用减少1点资源。再动",
+      "text_en": "Equip this if able. Otherwise, flip the top card of the event deck.\nAction - Destroy this: Weapon attacks cost you {r} less to activate this turn. Go again",
+      "source": "https://cards.fabtcg.com/card/tourney_blade_plate/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
+    "tourney_flip_visor": {
+      "id": "tourney_flip_visor",
+      "name_zh": "比武翻面护目镜",
+      "name_en": "Tourney Flip Visor",
+      "type_zh": "",
+      "type_en": "Event Equipment - Head",
+      "text_zh": "若能够则装备此牌。否则，翻开事件牌库顶的一张牌。\n行动——支付{r}{r}{r}，摧毁此牌：翻开事件牌库顶的2张牌。再动",
+      "text_en": "Equip this if able. Otherwise, flip the top card of the event deck.\nAction - {r}{r}{r}, destroy this: Flip the top 2 cards of the event deck. Go again",
+      "source": "https://cards.fabtcg.com/card/tourney_flip_visor/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
+    "tourney_hilt_holder": {
+      "id": "tourney_hilt_holder",
+      "name_zh": "比武剑柄护手",
+      "name_en": "Tourney Hilt Holder",
+      "type_zh": "",
+      "type_en": "Event Equipment - Arms",
+      "text_zh": "若能够则装备此牌。否则，翻开事件牌库顶的一张牌。\n攻击反应——摧毁此牌：本回合你的武器攻击获得+1力量。",
+      "text_en": "Equip this if able. Otherwise, flip the top card of the event deck.\nAttack Reaction - Destroy this: Your weapon attacks get +1{p} this turn.",
+      "source": "https://cards.fabtcg.com/card/tourney_hilt_holder/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
+        }
+      }
+    },
+    "tourney_poleyns": {
+      "id": "tourney_poleyns",
+      "name_zh": "比武膝甲",
+      "name_en": "Tourney Poleyns",
+      "type_zh": "",
+      "type_en": "Event Equipment - Legs",
+      "text_zh": "若能够则装备此牌。否则，翻开事件牌库顶的一张牌。\n攻击反应——摧毁此牌：目标武器攻击获得再动。",
+      "text_en": "Equip this if able. Otherwise, flip the top card of the event deck.\nAttack Reaction - Destroy this: Target weapon attack gets go again.",
+      "source": "https://cards.fabtcg.com/card/tourney_poleyns/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "0"
         }
       }
     },
@@ -9960,7 +10538,7 @@
       "id": "volcanic_vice",
       "name_zh": "火山虎钳",
       "name_en": "Volcanic Vice",
-      "type_zh": "Gaurdian 装备·手臂",
+      "type_zh": "守护者 装备·手臂",
       "type_en": "",
       "text_zh": "若你本回合创造过一个地震涌动，此牌获得法力虚空3。",
       "text_en": "If you've created a Seismic Surge this turn, this gets spellvoid 3.",
@@ -10274,6 +10852,28 @@
       "text_zh": "攻击反应——支付1点资源，横置此牌：从你的牌库中搜寻一张手里剑物品，将其放入竞技场，然后洗牌。仅当本战斗链中你命中两次或更多时才能启动此异能。\n刃碎",
       "text_en": "Attack Reaction - {r}, {t}: Search your deck for a Shuriken item, put it into the arena, then shuffle. Activate this only if you've hit 2 or more times this combat chain.\nBlade Break",
       "source": "https://cards.fabtcg.com/card/wind_cutter/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
+    "wristcuff_injectors": {
+      "id": "wristcuff_injectors",
+      "name_zh": "腕扣注射器",
+      "name_en": "Wristcuff Injectors",
+      "type_zh": "刺客 装备·手臂",
+      "type_en": "",
+      "text_zh": "行动——摧毁此牌：本回合你使用的下一张刺客攻击行动牌获得“当此牌命中英雄时，在其控制下创造一个虚弱、惰性或血腐疫病衍生物。”仅当你是莫蒂默时才能启动此异能。再动\n刃碎",
+      "text_en": "Action - Destroy this: The next Assassin attack action card you play this turn gets \"When this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.\" Activate this only if you are Mortimer. Go again\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/wristcuff_injectors/",
       "status": "machine-draft",
       "keywords": [
         "Blade Break"

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "abyssal_bite": {
       "id": "abyssal_bite",
@@ -1532,6 +1532,26 @@
       "keywords": [
         "Legendary"
       ],
+      "variants": {
+        "4": {
+          "pitch": "4",
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "soul_of_existence__4": {
+      "id": "soul_of_existence__4",
+      "name_zh": "存在之魂",
+      "name_en": "Soul of Existence",
+      "type_zh": "暗影 资源·宝石",
+      "type_en": "",
+      "text_zh": "传奇\n当此牌被投入资源时，失去1{h}。",
+      "text_en": "Legendary\nWhen this is pitched, lose 1{h}.",
+      "source": "https://cards.fabtcg.com/card/soul_of_existence/",
+      "status": "machine-draft",
+      "keywords": [],
       "variants": {
         "4": {
           "pitch": "4",

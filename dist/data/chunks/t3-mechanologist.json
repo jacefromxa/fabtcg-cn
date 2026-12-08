@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "absorption_dome": {
       "id": "absorption_dome",
@@ -533,6 +533,26 @@
           "cost": "0",
           "power": null,
           "defense": null
+        }
+      }
+    },
+    "change_of_mind": {
+      "id": "change_of_mind",
+      "name_zh": "改变心意",
+      "name_en": "Change of Mind",
+      "type_zh": "混沌 机械师 瞬间",
+      "type_en": "",
+      "text_zh": "敏专精\n翻面你的英雄。若你翻至{^}面，获得{r}{r}。若你翻至{v}面，你本回合的下一次攻击获得+2力量。",
+      "text_en": "Min Specialization\nFlip your hero. If you flip into your {^} face, gain {r}{r}. If you flip into your {v} face, your next attack this turn gets +2{p}.",
+      "source": "https://cards.fabtcg.com/card/change_of_mind/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
         }
       }
     },
@@ -2238,6 +2258,41 @@
         }
       }
     },
+    "kickback": {
+      "id": "kickback",
+      "name_zh": "回扣",
+      "name_en": "Kickback",
+      "type_zh": "刺客 机械师 行动·攻击",
+      "type_en": "",
+      "text_zh": "推进\n隐匿",
+      "text_en": "Boost\nStealth",
+      "source": "https://cards.fabtcg.com/card/kickback/",
+      "status": "machine-draft",
+      "keywords": [
+        "Boost",
+        "Stealth"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
     "lay_waste": {
       "id": "lay_waste",
       "name_zh": "夷为平地",
@@ -3448,6 +3503,40 @@
           "pitch": "3",
           "cost": "0",
           "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "rocket_powered_arrow": {
+      "id": "rocket_powered_arrow",
+      "name_zh": "火箭动力箭矢",
+      "name_en": "Rocket-Powered Arrow",
+      "type_zh": "机械师 游侠 行动·箭矢 攻击",
+      "type_en": "",
+      "text_zh": "推进",
+      "text_en": "Boost",
+      "source": "https://cards.fabtcg.com/card/rocket_powered_arrow/",
+      "status": "machine-draft",
+      "keywords": [
+        "Boost"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "4",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "3",
           "defense": "3"
         }
       }

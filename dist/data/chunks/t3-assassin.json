@@ -1,7 +1,67 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
+    "act_on_intel_haunts": {
+      "id": "act_on_intel_haunts",
+      "name_zh": "情报行动：藏身处",
+      "name_en": "Act on Intel: Haunts",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标带有契约的刺客攻击行动牌获得+1力量，以及“当此牌命中英雄时，放逐其牌库顶的一张牌。”",
+      "text_en": "Target Assassin attack action card with contract gets +1{p} and \"When this hits a hero, banish the top card of their deck.\"",
+      "source": "https://cards.fabtcg.com/card/act_on_intel_haunts/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "act_on_intel_plans": {
+      "id": "act_on_intel_plans",
+      "name_zh": "情报行动：计划",
+      "name_en": "Act on Intel: Plans",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标带有契约的刺客攻击行动牌获得+1力量，以及“当此牌命中英雄时，该英雄选择其军械库中的一张牌。放逐它。”",
+      "text_en": "Target Assassin attack action card with contract gets +1{p} and \"When this hits a hero, they choose a card in their arsenal. Banish it.\"",
+      "source": "https://cards.fabtcg.com/card/act_on_intel_plans/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "act_on_intel_whereabouts": {
+      "id": "act_on_intel_whereabouts",
+      "name_zh": "情报行动：行踪",
+      "name_en": "Act on Intel: Whereabouts",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标带有契约的刺客攻击行动牌获得+1力量，以及“当此牌命中英雄时，该英雄选择其手牌中的一张牌。放逐它。”",
+      "text_en": "Target Assassin attack action card with contract gets +1{p} and \"When this hits a hero, they choose a card in their hand. Banish it.\"",
+      "source": "https://cards.fabtcg.com/card/act_on_intel_whereabouts/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
     "already_dead": {
       "id": "already_dead",
       "name_zh": "已死之人",
@@ -462,6 +522,62 @@
         }
       }
     },
+    "break_down_the_bloodline": {
+      "id": "break_down_the_bloodline",
+      "name_zh": "击碎血脉",
+      "name_en": "Break Down the Bloodline",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "契约——若你是阿拉克尼，你受契约束缚以放逐对手的刺客牌。每当你完成此契约时，创造一个银币衍生物。\n若你是阿拉克尼，此牌获得“当此牌命中英雄时，放逐其牌库顶的一张牌。”",
+      "text_en": "Contract - If you are Arakni, you are contracted to banish opponents' Assassin cards. Whenever you complete this contract, create a Silver token.\nIf you are Arakni, this gets \"When this hits a hero, banish the top card of their deck.\"",
+      "source": "https://cards.fabtcg.com/card/break_down_the_bloodline/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "2",
+          "power": "5",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "3"
+        }
+      }
+    },
+    "bribe_the_guards": {
+      "id": "bribe_the_guards",
+      "name_zh": "贿赂守卫",
+      "name_en": "Bribe the Guards",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n瞬间——摧毁你控制的一个银币：防御此牌的目标牌在此战斗链中获得-1防御。",
+      "text_en": "Stealth\nInstant - Destroy a Silver you control: Target card defending this gets -1{d} this combat chain.",
+      "source": "https://cards.fabtcg.com/card/bribe_the_guards/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
     "codex_of_bloodrot": {
       "id": "codex_of_bloodrot",
       "name_zh": "血腐秘典",
@@ -471,6 +587,28 @@
       "text_zh": "每位英雄将手牌中的一张牌牌面朝下放入其军械库。\n在你控制下创造一个沉思衍生物，并在每位对手的控制下创造一个血腐疫病衍生物。\n再动",
       "text_en": "Each hero puts a card from their hand face-down into their arsenal.\nCreate a Ponder token under your control and a Bloodrot Pox token under each opponent's control.\nGo again",
       "source": "https://cards.fabtcg.com/card/codex_of_bloodrot/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "codex_of_exertion": {
+      "id": "codex_of_exertion",
+      "name_zh": "力竭典籍",
+      "name_en": "Codex of Exertion",
+      "type_zh": "刺客·游侠 行动",
+      "type_en": "",
+      "text_zh": "每位英雄将其军械库中的一张牌放入手牌。每位如此做的英雄抽一张牌。\n在你控制下创造一个沉思衍生物，并在每位对手的控制下创造一个力竭衍生物。\n再动",
+      "text_en": "Each hero puts a card from their arsenal into their hand. Each hero that does, draws a card.\nCreate a Ponder token under your control and an Exertion token under each opponent's control.\nGo again",
+      "source": "https://cards.fabtcg.com/card/codex_of_exertion/",
       "status": "machine-draft",
       "keywords": [
         "Go again"
@@ -544,6 +682,50 @@
           "pitch": "3",
           "cost": "0",
           "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "concoct_agony": {
+      "id": "concoct_agony",
+      "name_zh": "炮制苦痛",
+      "name_en": "Concoct Agony",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n若本链环中你使用或启动过3次或更多攻击反应，此牌获得+3力量，以及“当此牌命中英雄时，放逐其军械库中的所有牌。”",
+      "text_en": "Stealth\nIf you've played or activated 3 or more attack reactions this chain link, this gets +3{p} and \"When this hits a hero, banish all cards in their arsenal.\"",
+      "source": "https://cards.fabtcg.com/card/concoct_agony/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        }
+      }
+    },
+    "continued_coercion": {
+      "id": "continued_coercion",
+      "name_zh": "持续胁迫",
+      "name_en": "Continued Coercion",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n当此牌离开战斗链时，本链环中的攻击获得再动。",
+      "text_en": "Stealth\nWhen this leaves the combat chain, attacks get go again this chain link.",
+      "source": "https://cards.fabtcg.com/card/continued_coercion/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
           "defense": "3"
         }
       }
@@ -658,6 +840,40 @@
         }
       }
     },
+    "decapitate_the_disloyal": {
+      "id": "decapitate_the_disloyal",
+      "name_zh": "斩首不忠者",
+      "name_en": "Decapitate the Disloyal",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "契约——你受契约束缚以放逐对手无类别且无天赋的牌。每当你完成此契约时，创造一个银币衍生物。\n当此牌命中英雄时，放逐其牌库顶的一张牌。",
+      "text_en": "Contract - You are contracted to banish opponents' cards with no class or talent. Whenever you complete this contract, create a Silver token.\nWhen this hits a hero, banish the top card of their deck.",
+      "source": "https://cards.fabtcg.com/card/decapitate_the_disloyal/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "2",
+          "power": "5",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "3"
+        }
+      }
+    },
     "defang_the_dragon": {
       "id": "defang_the_dragon",
       "name_zh": "拔掉龙牙",
@@ -681,6 +897,28 @@
         }
       }
     },
+    "demoralize_the_dracai": {
+      "id": "demoralize_the_dracai",
+      "name_zh": "挫败龙裔",
+      "name_en": "Demoralize the Dracai",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "契约——你受契约束缚以放逐对手的红色牌。每当你完成此契约时，创造一个银币衍生物。\n每当你控制的攻击行动牌命中英雄时，放逐其牌库顶的一张牌。",
+      "text_en": "Contract - You are contracted to banish opponents' red cards. Whenever you complete this contract, create a Silver token.\nWhenever an attack action card you control hits a hero, banish the top card of their deck.",
+      "source": "https://cards.fabtcg.com/card/demoralize_the_dracai/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        }
+      }
+    },
     "desires_of_flesh": {
       "id": "desires_of_flesh",
       "name_zh": "肉欲",
@@ -693,6 +931,41 @@
       "status": "machine-draft",
       "keywords": [
         "Stealth"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
+    "desperate_drive": {
+      "id": "desperate_drive",
+      "name_zh": "亡命突进",
+      "name_en": "Desperate Drive",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n若你受感染，此牌获得再动。",
+      "text_en": "Stealth\nIf you are infected, this gets go again.",
+      "source": "https://cards.fabtcg.com/card/desperate_drive/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth",
+        "Go again"
       ],
       "variants": {
         "1": {
@@ -749,6 +1022,60 @@
         }
       }
     },
+    "easy_prey": {
+      "id": "easy_prey",
+      "name_zh": "易捕之猎",
+      "name_en": "Easy Prey",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标刺客攻击在攻击受感染英雄期间获得+3力量。",
+      "text_en": "Target Assassin attack gets +3{p} while it's attacking an infected hero.",
+      "source": "https://cards.fabtcg.com/card/easy_prey/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": null,
+          "defense": "3",
+          "text_zh": "目标刺客攻击在攻击受感染英雄期间获得+2力量。"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3",
+          "text_zh": "目标刺客攻击在攻击受感染英雄期间获得+1力量。"
+        }
+      }
+    },
+    "emergency_services": {
+      "id": "emergency_services",
+      "name_zh": "紧急救援",
+      "name_en": "Emergency Services",
+      "type_zh": "刺客 瞬间",
+      "type_en": "",
+      "text_zh": "治愈对手控制的任意数量名称各异的疾病。\n创造两倍于此数量的银币衍生物。",
+      "text_en": "Cure any number of diseases with different names an opponent controls.\nCreate twice that many Silver tokens.",
+      "source": "https://cards.fabtcg.com/card/emergency_services/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
     "eradicate": {
       "id": "eradicate",
       "name_zh": "铲除",
@@ -767,6 +1094,74 @@
           "pitch": "2",
           "cost": "1",
           "power": "4",
+          "defense": "3"
+        }
+      }
+    },
+    "escaped_subject": {
+      "id": "escaped_subject",
+      "name_zh": "逃脱的受试者",
+      "name_en": "Escaped Subject",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若防御英雄受感染，此牌获得再动。",
+      "text_en": "If the defending hero is infected, this gets go again.",
+      "source": "https://cards.fabtcg.com/card/escaped_subject/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "4",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        }
+      }
+    },
+    "eviscerate_the_enervated": {
+      "id": "eviscerate_the_enervated",
+      "name_zh": "撕裂衰弱者",
+      "name_en": "Eviscerate the Enervated",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "契约——你受契约束缚以放逐受感染对手的牌。每当你完成此契约时，创造一个银币衍生物。\n当此牌命中英雄时，放逐其牌库顶的一张牌。",
+      "text_en": "Contract - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\nWhen this hits a hero, banish the top card of their deck.",
+      "source": "https://cards.fabtcg.com/card/eviscerate_the_enervated/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "4",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "3",
           "defense": "3"
         }
       }
@@ -801,6 +1196,26 @@
           "pitch": "3",
           "cost": "1",
           "power": "3",
+          "defense": "3"
+        }
+      }
+    },
+    "expense_not_spared": {
+      "id": "expense_not_spared",
+      "name_zh": "不惜代价",
+      "name_en": "Expense Not Spared",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "作为使用此牌的额外费用，摧毁你控制的2个银币。\n目标刺客攻击行动牌获得+5力量。",
+      "text_en": "As an additional cost to play this, destroy 2 Silver you control.\nTarget Assassin attack action card gets +5{p}.",
+      "source": "https://cards.fabtcg.com/card/expense_not_spared/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": null,
           "defense": "3"
         }
       }
@@ -850,6 +1265,98 @@
         }
       }
     },
+    "festering_exhaustion": {
+      "id": "festering_exhaustion",
+      "name_zh": "溃烂力竭",
+      "name_en": "Festering Exhaustion",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标刺客攻击行动牌获得再动，以及“当此牌命中英雄时，在其控制下创造一个力竭衍生物。”",
+      "text_en": "Target Assassin attack action card gets go again and \"When this hits a hero, create an Inertia token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/festering_exhaustion/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "festering_rot": {
+      "id": "festering_rot",
+      "name_zh": "溃烂腐坏",
+      "name_en": "Festering Rot",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标刺客攻击行动牌获得再动，以及“当此牌命中英雄时，在其控制下创造一个血腐疫病衍生物。”",
+      "text_en": "Target Assassin attack action card gets go again and \"When this hits a hero, create a Bloodrot Pox token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/festering_rot/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "festering_weakness": {
+      "id": "festering_weakness",
+      "name_zh": "溃烂虚弱",
+      "name_en": "Festering Weakness",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标刺客攻击行动牌获得再动，以及“当此牌命中英雄时，在其控制下创造一个虚弱衍生物。”",
+      "text_en": "Target Assassin attack action card gets go again and \"When this hits a hero, create a Frailty token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/festering_weakness/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "feverish_strike": {
+      "id": "feverish_strike",
+      "name_zh": "发热打击",
+      "name_en": "Feverish Strike",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若你受感染，此牌获得+1力量。",
+      "text_en": "If you are infected, this gets +1{p}.",
+      "source": "https://cards.fabtcg.com/card/feverish_strike/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "2",
+          "power": "5",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "3"
+        }
+      }
+    },
     "fleece_the_frail": {
       "id": "fleece_the_frail",
       "name_zh": "劫弱",
@@ -884,6 +1391,28 @@
         }
       }
     },
+    "flip_the_script": {
+      "id": "flip_the_script",
+      "name_zh": "逆转剧本",
+      "name_en": "Flip the Script",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n当此牌离开战斗链时，本链环中的攻击获得+1力量。",
+      "text_en": "Stealth\nWhen this leaves the combat chain, attacks get +1{p} this chain link.",
+      "source": "https://cards.fabtcg.com/card/flip_the_script/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
     "frailty_trap": {
       "id": "frailty_trap",
       "name_zh": "虚弱陷阱",
@@ -898,6 +1427,26 @@
       "variants": {
         "1": {
           "pitch": "1",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "funded_research": {
+      "id": "funded_research",
+      "name_zh": "资助研究",
+      "name_en": "Funded Research",
+      "type_zh": "刺客 行动",
+      "type_en": "",
+      "text_zh": "若本回合你完成过契约，在每位对手英雄的控制下各创造一个虚弱、惰性和血腐疫病衍生物。",
+      "text_en": "If you've completed a contract this turn, create a Frailty, Inertia, and Bloodrot Pox token under each opposing hero's control.",
+      "source": "https://cards.fabtcg.com/card/funded_research/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
           "cost": "0",
           "power": null,
           "defense": "3"
@@ -1146,6 +1695,38 @@
         }
       }
     },
+    "in_the_hot_zone": {
+      "id": "in_the_hot_zone",
+      "name_zh": "身处热区",
+      "name_en": "In the Hot Zone",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击时，在你控制下创造一个血腐疫病衍生物。",
+      "text_en": "When this attacks, create a Bloodrot Pox token under your control.",
+      "source": "https://cards.fabtcg.com/card/in_the_hot_zone/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "6",
+          "defense": "2"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "5",
+          "defense": "2"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "4",
+          "defense": "2"
+        }
+      }
+    },
     "inertia_trap": {
       "id": "inertia_trap",
       "name_zh": "惰性陷阱",
@@ -1311,6 +1892,46 @@
         }
       }
     },
+    "just_my_type": {
+      "id": "just_my_type",
+      "name_zh": "正合我意",
+      "name_en": "Just My Type",
+      "type_zh": "刺客 防御反应",
+      "type_en": "",
+      "text_zh": "当此牌防御时，说出一张牌名，然后攻击英雄展示其牌库顶的一张牌。若其为被说出的牌，放逐它并创造一个银币衍生物。",
+      "text_en": "When this defends, name a card, then the attacking hero reveals the top card of their deck. If it's the named card, banish it and create a Silver token.",
+      "source": "https://cards.fabtcg.com/card/just_my_type/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "kill_confirmed": {
+      "id": "kill_confirmed",
+      "name_zh": "击杀确认",
+      "name_en": "Kill Confirmed",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击时，说出一张牌名，然后防御英雄展示其牌库顶的一张牌。若其为被说出的牌，放逐它并创造一个银币衍生物。",
+      "text_en": "When this attacks, name a card, then the defending hero reveals the top card of their deck. If it's the named card, banish it and create a Silver token.",
+      "source": "https://cards.fabtcg.com/card/kill_confirmed/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        }
+      }
+    },
     "kiss_of_death": {
       "id": "kiss_of_death",
       "name_zh": "死亡之吻",
@@ -1365,6 +1986,58 @@
           "cost": "0",
           "power": "1",
           "defense": "3"
+        }
+      }
+    },
+    "lab_rat": {
+      "id": "lab_rat",
+      "name_zh": "实验鼠",
+      "name_en": "Lab Rat",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若防御英雄受感染，此牌获得+1力量。",
+      "text_en": "If the defending hero is infected, this gets +1{p}.",
+      "source": "https://cards.fabtcg.com/card/lab_rat/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "2",
+          "power": "5",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "3"
+        }
+      }
+    },
+    "languid_pace": {
+      "id": "languid_pace",
+      "name_zh": "迟缓步伐",
+      "name_en": "Languid Pace",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击或防御时，在每位英雄的控制下各创造一个惰性衍生物。",
+      "text_en": "When this attacks or defends, create an Inertia token under each hero's control.",
+      "source": "https://cards.fabtcg.com/card/languid_pace/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "3",
+          "defense": "2"
         }
       }
     },
@@ -1805,6 +2478,48 @@
         }
       }
     },
+    "outbreak": {
+      "id": "outbreak",
+      "name_zh": "爆发",
+      "name_en": "Outbreak",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "目标刺客攻击行动牌获得+3力量，以及“当此牌命中英雄时，在其控制下创造一个虚弱、惰性和血腐疫病衍生物。”",
+      "text_en": "Target Assassin attack action card gets +3{p} and \"When this hits a hero, create a Frailty, Inertia, and Bloodrot Pox token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/outbreak/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "3",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "painful_choice": {
+      "id": "painful_choice",
+      "name_zh": "痛苦抉择",
+      "name_en": "Painful Choice",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n当此牌攻击时，你可以将手牌中的一张牌置于你的牌库底。若如此做，此牌获得+4力量，除非防御英雄选择其手牌中的一张牌。放逐所选的牌。",
+      "text_en": "Stealth\nWhen this attacks, you may put a card from your hand on the bottom of your deck. If you do, this gets +4{p} unless the defending hero chooses a card in their hand. Banish the chosen card.",
+      "source": "https://cards.fabtcg.com/card/painful_choice/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        }
+      }
+    },
     "patient_zero": {
       "id": "patient_zero",
       "name_zh": "零号病人",
@@ -1835,6 +2550,72 @@
           "pitch": "3",
           "cost": "0",
           "power": "1",
+          "defense": "3"
+        }
+      }
+    },
+    "patrons_lockbox_carriers": {
+      "id": "patrons_lockbox_carriers",
+      "name_zh": "赞助人的宝箱：带菌者",
+      "name_en": "Patron's Lockbox: Carriers",
+      "type_zh": "刺客 行动·物品",
+      "type_en": "",
+      "text_zh": "再动\n当你完成契约时，摧毁此牌。若如此做，在一位对手英雄的控制下创造一个虚弱、惰性或血腐疫病衍生物。",
+      "text_en": "Go again\nWhen you complete a contract, destroy this. If you do, create a Frailty, Inertia, or Bloodrot Pox token under an opposing hero's control.",
+      "source": "https://cards.fabtcg.com/card/patrons_lockbox_carriers/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "patrons_lockbox_serums": {
+      "id": "patrons_lockbox_serums",
+      "name_zh": "赞助人的宝箱：血清",
+      "name_en": "Patron's Lockbox: Serums",
+      "type_zh": "刺客 行动·物品",
+      "type_en": "",
+      "text_zh": "再动\n当你完成契约时，摧毁此牌。若如此做，获得1个行动点。",
+      "text_en": "Go again\nWhen you complete a contract, destroy this. If you do, gain 1 action point.",
+      "source": "https://cards.fabtcg.com/card/patrons_lockbox_serums/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "patrons_lockbox_valuables": {
+      "id": "patrons_lockbox_valuables",
+      "name_zh": "赞助人的宝箱：贵重品",
+      "name_en": "Patron's Lockbox: Valuables",
+      "type_zh": "刺客 行动·物品",
+      "type_en": "",
+      "text_zh": "再动\n当你完成契约时，摧毁此牌。若如此做，创造2个银币衍生物。",
+      "text_en": "Go again\nWhen you complete a contract, destroy this. If you do, create 2 Silver tokens.",
+      "source": "https://cards.fabtcg.com/card/patrons_lockbox_valuables/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
           "defense": "3"
         }
       }
@@ -1933,6 +2714,48 @@
           "pitch": "3",
           "cost": "0",
           "power": "1",
+          "defense": "3"
+        }
+      }
+    },
+    "pick_your_poison": {
+      "id": "pick_your_poison",
+      "name_zh": "自选毒药",
+      "name_en": "Pick Your Poison",
+      "type_zh": "刺客 行动",
+      "type_en": "",
+      "text_zh": "每位对手英雄选择虚弱、惰性或血腐疫病。在其控制下创造其未选择的2种衍生物。\n再动",
+      "text_en": "Each opposing hero chooses Frailty, Inertia, or Bloodrot Pox. Create the 2 tokens they didn't choose under their control.\nGo again",
+      "source": "https://cards.fabtcg.com/card/pick_your_poison/",
+      "status": "machine-draft",
+      "keywords": [
+        "Go again"
+      ],
+      "variants": {
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": null,
+          "defense": "2"
+        }
+      }
+    },
+    "pinpoint_elimination": {
+      "id": "pinpoint_elimination",
+      "name_zh": "精准清除",
+      "name_en": "Pinpoint Elimination",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "说出一张牌名，然后防御英雄展示其牌库顶的一张牌。若其为被说出的牌，放逐它并创造一个银币衍生物。",
+      "text_en": "Name a card, then the defending hero reveals the top card of their deck. If it's the named card, banish it and create a Silver token.",
+      "source": "https://cards.fabtcg.com/card/pinpoint_elimination/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
           "defense": "3"
         }
       }
@@ -2045,6 +2868,49 @@
           "pitch": "1",
           "cost": "0",
           "power": "3",
+          "defense": "3"
+        }
+      }
+    },
+    "professional_rivalry": {
+      "id": "professional_rivalry",
+      "name_zh": "职业竞争",
+      "name_en": "Professional Rivalry",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n契约——你受契约束缚以命中一位刺客英雄。每当你完成此契约时，创造一个银币衍生物。",
+      "text_en": "Stealth\nContract - You are contracted to hit an Assassin hero. Whenever you complete this contract, create a Silver token.",
+      "source": "https://cards.fabtcg.com/card/professional_rivalry/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth",
+        "Contract"
+      ],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
+    "prolonged_illness": {
+      "id": "prolonged_illness",
+      "name_zh": "久病",
+      "name_en": "Prolonged Illness",
+      "type_zh": "刺客 瞬间",
+      "type_en": "",
+      "text_zh": "直到回合结束，每当一个疾病衍生物被摧毁时，若其为本回合第一个被摧毁的该名称疾病衍生物，则在同一位英雄的控制下创造一个它的复制衍生物。",
+      "text_en": "Until end of turn, whenever a disease token is destroyed, if it's the first disease token with that name that's been destroyed this turn, create a token copy of it under the same hero's control.",
+      "source": "https://cards.fabtcg.com/card/prolonged_illness/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
           "defense": "3"
         }
       }
@@ -2189,6 +3055,40 @@
           "pitch": "3",
           "cost": "2",
           "power": "4",
+          "defense": "3"
+        }
+      }
+    },
+    "repeat_reconnaissance": {
+      "id": "repeat_reconnaissance",
+      "name_zh": "重复侦察",
+      "name_en": "Repeat Reconnaissance",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n若你是乌祖里，此牌获得“当此牌被2张或更多牌防御时，你可以将你坟场中一张费用为2的攻击行动牌置于你的牌库底。”",
+      "text_en": "Stealth\nIf you are Uzuri, this gets \"When this is defended by 2 or more cards, you may put an attack action card with cost 2 from your graveyard on the bottom of your deck.\"",
+      "source": "https://cards.fabtcg.com/card/repeat_reconnaissance/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
           "defense": "3"
         }
       }
@@ -2375,6 +3275,66 @@
         }
       }
     },
+    "seed_bloodrot": {
+      "id": "seed_bloodrot",
+      "name_zh": "播种血腐疫病",
+      "name_en": "Seed Bloodrot",
+      "type_zh": "刺客 瞬间",
+      "type_en": "",
+      "text_zh": "在每位英雄的控制下各创造一个血腐疫病衍生物。",
+      "text_en": "Create a Bloodrot Pox token under each hero's control.",
+      "source": "https://cards.fabtcg.com/card/seed_bloodrot/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "seed_frailty": {
+      "id": "seed_frailty",
+      "name_zh": "播种虚弱",
+      "name_en": "Seed Frailty",
+      "type_zh": "刺客 瞬间",
+      "type_en": "",
+      "text_zh": "在每位英雄的控制下各创造一个虚弱衍生物。",
+      "text_en": "Create a Frailty token under each hero's control.",
+      "source": "https://cards.fabtcg.com/card/seed_frailty/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": null
+        }
+      }
+    },
+    "seed_inertia": {
+      "id": "seed_inertia",
+      "name_zh": "播种惰性",
+      "name_en": "Seed Inertia",
+      "type_zh": "刺客 瞬间",
+      "type_en": "",
+      "text_zh": "在每位英雄的控制下各创造一个惰性衍生物。",
+      "text_en": "Create an Inertia token under each hero's control.",
+      "source": "https://cards.fabtcg.com/card/seed_inertia/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "seeker_kunai": {
       "id": "seeker_kunai",
       "name_zh": "追命苦无",
@@ -2471,6 +3431,88 @@
         }
       }
     },
+    "sick_intent": {
+      "id": "sick_intent",
+      "name_zh": "病态意图",
+      "name_en": "Sick Intent",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "契约——你受契约束缚以在对手的控制下创造疾病衍生物。每当你完成此契约时，创造一个银币衍生物。\n当此牌命中英雄时，在其控制下创造一个虚弱、惰性或血腐疫病衍生物。",
+      "text_en": "Contract - You are contracted to create disease tokens under opponents' control. Whenever you complete this contract, create a Silver token.\nWhen this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.",
+      "source": "https://cards.fabtcg.com/card/sick_intent/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        }
+      }
+    },
+    "sickening_exhaustion": {
+      "id": "sickening_exhaustion",
+      "name_zh": "致病力竭",
+      "name_en": "Sickening Exhaustion",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "若防御英雄受感染，将其军械库中的所有牌置于其牌库底。",
+      "text_en": "If the defending hero is infected, put all cards in their arsenal on the bottom of their deck.",
+      "source": "https://cards.fabtcg.com/card/sickening_exhaustion/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "sickening_rot": {
+      "id": "sickening_rot",
+      "name_zh": "致病腐坏",
+      "name_en": "Sickening Rot",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "若防御英雄受感染，除非其支付{r}{r}{r}，否则对其造成2点伤害。",
+      "text_en": "If the defending hero is infected, deal 2 damage to them unless they pay {r}{r}{r}.",
+      "source": "https://cards.fabtcg.com/card/sickening_rot/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "sickening_weakness": {
+      "id": "sickening_weakness",
+      "name_zh": "致病虚弱",
+      "name_en": "Sickening Weakness",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "若防御英雄受感染，防御牌在此链环中获得-1防御。",
+      "text_en": "If the defending hero is infected, defending cards get -1{d} this chain link.",
+      "source": "https://cards.fabtcg.com/card/sickening_weakness/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
     "sirens_call": {
       "id": "sirens_call",
       "name_zh": "海妖召唤",
@@ -2500,6 +3542,40 @@
       "text_zh": "契约——你受契约束缚以放逐对手的“非攻击”行动牌。每当你完成此契约时，创造一个银币衍生物。\n当此牌命中英雄时，放逐其牌库顶的一张牌。",
       "text_en": "Contract - You are contracted to banish opponents' 'non-attack' action cards. Whenever you complete this contract, create a Silver token.\nWhen this hits a hero, banish the top card of their deck.",
       "source": "https://cards.fabtcg.com/card/slay_the_scholars/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "4",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        }
+      }
+    },
+    "slice_the_sickly": {
+      "id": "slice_the_sickly",
+      "name_zh": "割裂病弱者",
+      "name_en": "Slice the Sickly",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "契约——你受契约束缚以放逐受感染对手的牌。每当你完成此契约时，创造一个银币衍生物。\n当此牌命中英雄时，放逐其牌库顶的一张牌。",
+      "text_en": "Contract - You are contracted to banish infected opponents' cards. Whenever you complete this contract, create a Silver token.\nWhen this hits a hero, banish the top card of their deck.",
+      "source": "https://cards.fabtcg.com/card/slice_the_sickly/",
       "status": "machine-draft",
       "keywords": [
         "Contract"
@@ -2579,6 +3655,126 @@
         }
       }
     },
+    "sneaking_exhaustion": {
+      "id": "sneaking_exhaustion",
+      "name_zh": "潜袭力竭",
+      "name_en": "Sneaking Exhaustion",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若本链环中你使用或启动过攻击反应，此牌获得“当此牌命中英雄时，在其控制下创造一个力竭衍生物。”",
+      "text_en": "If you've played or activated an attack reaction this chain link, this gets \"When this hits a hero, create an Inertia token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/sneaking_exhaustion/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        }
+      }
+    },
+    "sneaking_rot": {
+      "id": "sneaking_rot",
+      "name_zh": "潜袭腐坏",
+      "name_en": "Sneaking Rot",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若本链环中你使用或启动过攻击反应，此牌获得“当此牌命中英雄时，在其控制下创造一个血腐疫病衍生物。”",
+      "text_en": "If you've played or activated an attack reaction this chain link, this gets \"When this hits a hero, create a Bloodrot Pox token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/sneaking_rot/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        }
+      }
+    },
+    "sneaking_weakness": {
+      "id": "sneaking_weakness",
+      "name_zh": "潜袭虚弱",
+      "name_en": "Sneaking Weakness",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若本链环中你使用或启动过攻击反应，此牌获得“当此牌命中英雄时，在其控制下创造一个虚弱衍生物。”",
+      "text_en": "If you've played or activated an attack reaction this chain link, this gets \"When this hits a hero, create a Frailty token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/sneaking_weakness/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3"
+        }
+      }
+    },
+    "spawn_bloodrot": {
+      "id": "spawn_bloodrot",
+      "name_zh": "催生血腐疫病",
+      "name_en": "Spawn Bloodrot",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌命中一位刺客英雄时，在其控制下创造一个血腐疫病衍生物。",
+      "text_en": "When this hits an Assassin hero, create a Bloodrot Pox token under their control.",
+      "source": "https://cards.fabtcg.com/card/spawn_bloodrot/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        }
+      }
+    },
+    "spawn_frailty": {
+      "id": "spawn_frailty",
+      "name_zh": "催生虚弱",
+      "name_en": "Spawn Frailty",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌命中一位刺客英雄时，在其控制下创造一个虚弱衍生物。",
+      "text_en": "When this hits an Assassin hero, create a Frailty token under their control.",
+      "source": "https://cards.fabtcg.com/card/spawn_frailty/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        }
+      }
+    },
+    "spawn_inertia": {
+      "id": "spawn_inertia",
+      "name_zh": "催生惰性",
+      "name_en": "Spawn Inertia",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌命中一位刺客英雄时，在其控制下创造一个惰性衍生物。",
+      "text_en": "When this hits an Assassin hero, create an Inertia token under their control.",
+      "source": "https://cards.fabtcg.com/card/spawn_inertia/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        }
+      }
+    },
     "spiders_bite": {
       "id": "spiders_bite",
       "name_zh": "蜘蛛之咬",
@@ -2598,6 +3794,28 @@
           "cost": null,
           "power": "1",
           "defense": null
+        }
+      }
+    },
+    "spike_slasher": {
+      "id": "spike_slasher",
+      "name_zh": "尖刺斩击者",
+      "name_en": "Spike Slasher",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n当此牌攻击时，本链环中攻击反应牌的使用费用减少1点资源。",
+      "text_en": "Stealth\nWhen this attacks, attack reaction cards cost {r} less to play this chain link.",
+      "source": "https://cards.fabtcg.com/card/spike_slasher/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
         }
       }
     },
@@ -2737,6 +3955,28 @@
         }
       }
     },
+    "tailored_targeting": {
+      "id": "tailored_targeting",
+      "name_zh": "定制目标",
+      "name_en": "Tailored Targeting",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "当此牌攻击时，说出一张牌名。\n契约——你受契约束缚以放逐对手具有所选名称的牌。每当你完成此契约时，创造一个银币衍生物。\n每当本链环中你命中一位对手英雄时，放逐其牌库顶的一张牌。若其为被说出的牌，重复此流程。",
+      "text_en": "When this attacks, name a card.\nContract - You are contracted to banish opponents' cards with the chosen name. Whenever you complete this contract, create a Silver token.\nWhenever you hit an opposing hero this chain link, banish the top card of their deck. If it's the named card, repeat this process.",
+      "source": "https://cards.fabtcg.com/card/tailored_targeting/",
+      "status": "machine-draft",
+      "keywords": [
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "4",
+          "defense": "3"
+        }
+      }
+    },
     "take_up_the_mantle": {
       "id": "take_up_the_mantle",
       "name_zh": "继承衣钵",
@@ -2773,6 +4013,38 @@
           "pitch": "1",
           "cost": "0",
           "power": null,
+          "defense": "3"
+        }
+      }
+    },
+    "the_spiders_cut": {
+      "id": "the_spiders_cut",
+      "name_zh": "蜘蛛之割",
+      "name_en": "The Spider's Cut",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "作为使用此牌的额外费用，摧毁你控制的一个银币。\n当此牌命中英雄时，创造2个银币衍生物。",
+      "text_en": "As an additional cost to play this, destroy a Silver you control.\nWhen this hits a hero, create 2 Silver tokens.",
+      "source": "https://cards.fabtcg.com/card/the_spiders_cut/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "6",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "4",
           "defense": "3"
         }
       }
@@ -2844,6 +4116,38 @@
           "power": null,
           "defense": "2",
           "text_zh": "本回合你使用的下一张刺客或游侠攻击行动牌获得“当此牌命中英雄时，该英雄失去3点生命。”\n再动"
+        }
+      }
+    },
+    "triple_blind": {
+      "id": "triple_blind",
+      "name_zh": "三重盲试",
+      "name_en": "Triple Blind",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若你是莫蒂默，此牌获得“当此牌命中英雄时，该英雄选择虚弱、惰性或血腐疫病。在其控制下创造所选衍生物。”",
+      "text_en": "If you are Mortimer, this gets \"When this hits a hero, they choose Frailty, Inertia, or Bloodrot Pox. Create that token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/triple_blind/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "1",
+          "power": "4",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "1",
+          "power": "3",
+          "defense": "3"
         }
       }
     },
@@ -2968,6 +4272,26 @@
         }
       }
     },
+    "viral_accelerant": {
+      "id": "viral_accelerant",
+      "name_zh": "病毒加速剂",
+      "name_en": "Viral Accelerant",
+      "type_zh": "刺客 攻击反应",
+      "type_en": "",
+      "text_zh": "对于你控制的每一种名称各异的疾病衍生物，在防御英雄的控制下创造一个它的复制衍生物。",
+      "text_en": "For each disease token you control with a different name, create a token copy of it under the defending hero's control.",
+      "source": "https://cards.fabtcg.com/card/viral_accelerant/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": null,
+          "defense": "3"
+        }
+      }
+    },
     "viral_diffusion": {
       "id": "viral_diffusion",
       "name_zh": "病毒扩散",
@@ -2985,6 +4309,76 @@
           "cost": "3",
           "power": null,
           "defense": "4"
+        }
+      }
+    },
+    "viral_sampling": {
+      "id": "viral_sampling",
+      "name_zh": "病毒采样",
+      "name_en": "Viral Sampling",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n契约——你受契约束缚以命中一位受感染的对手英雄。每当你完成此契约时，创造一个银币衍生物。",
+      "text_en": "Stealth\nContract - You are contracted to hit an infected opposing hero. Whenever you complete this contract, create a Silver token.",
+      "source": "https://cards.fabtcg.com/card/viral_sampling/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth",
+        "Contract"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
+        }
+      }
+    },
+    "virulent_cascade": {
+      "id": "virulent_cascade",
+      "name_zh": "剧毒连锁",
+      "name_en": "Virulent Cascade",
+      "type_zh": "混沌 刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "隐匿\n当此牌攻击时，随机选择力竭、惰性或血腐疫病，并在你控制下创造该衍生物。\n若你与防御英雄均受感染，此牌获得+1力量和再动。",
+      "text_en": "Stealth\nWhen this attacks, choose Exertion, Inertia, or Bloodrot Pox at random and create that token under your control.\nIf you and the defending hero are infected, this gets +1{p} and go again.",
+      "source": "https://cards.fabtcg.com/card/virulent_cascade/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth",
+        "Go again"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "1",
+          "defense": "3"
         }
       }
     },
@@ -3017,6 +4411,40 @@
           "cost": "0",
           "power": "2",
           "defense": "2"
+        }
+      }
+    },
+    "whisper_shot": {
+      "id": "whisper_shot",
+      "name_zh": "低语射击",
+      "name_en": "Whisper Shot",
+      "type_zh": "刺客 游侠 行动·箭矢 攻击",
+      "type_en": "",
+      "text_zh": "隐匿",
+      "text_en": "Stealth",
+      "source": "https://cards.fabtcg.com/card/whisper_shot/",
+      "status": "machine-draft",
+      "keywords": [
+        "Stealth"
+      ],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "0",
+          "power": "4",
+          "defense": "3"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "0",
+          "power": "3",
+          "defense": "3"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "0",
+          "power": "2",
+          "defense": "3"
         }
       }
     },
@@ -3084,6 +4512,66 @@
           "pitch": "3",
           "cost": "0",
           "power": "1",
+          "defense": "3"
+        }
+      }
+    },
+    "wound_excavation": {
+      "id": "wound_excavation",
+      "name_zh": "伤口挖掘",
+      "name_en": "Wound Excavation",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若本战斗链中你用匕首命中过，此牌获得“当此牌命中英雄时，该英雄失去1点生命。”",
+      "text_en": "If you've hit with a dagger this combat chain, this gets \"When this hits a hero, they lose 1{h}.\"",
+      "source": "https://cards.fabtcg.com/card/wound_excavation/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        }
+      }
+    },
+    "wound_excision": {
+      "id": "wound_excision",
+      "name_zh": "伤口切除",
+      "name_en": "Wound Excision",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若本战斗链中你用匕首命中过，此牌获得“当此牌命中英雄时，放逐其牌库顶的2张牌。”",
+      "text_en": "If you've hit with a dagger this combat chain, this gets \"When this hits a hero, banish the top 2 cards of their deck.\"",
+      "source": "https://cards.fabtcg.com/card/wound_excision/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
+          "defense": "3"
+        }
+      }
+    },
+    "wound_extraction": {
+      "id": "wound_extraction",
+      "name_zh": "伤口拔除",
+      "name_en": "Wound Extraction",
+      "type_zh": "刺客 行动·攻击",
+      "type_en": "",
+      "text_zh": "若本战斗链中你用匕首命中过，此牌获得“当此牌命中英雄时，在其控制下创造一个虚弱、惰性或血腐疫病衍生物。”",
+      "text_en": "If you've hit with a dagger this combat chain, this gets \"When this hits a hero, create a Frailty, Inertia, or Bloodrot Pox token under their control.\"",
+      "source": "https://cards.fabtcg.com/card/wound_extraction/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "1",
+          "power": "5",
           "defense": "3"
         }
       }

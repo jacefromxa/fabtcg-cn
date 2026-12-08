@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "act_of_glory": {
       "id": "act_of_glory",
@@ -529,7 +529,8 @@
           "pitch": "1",
           "cost": "3",
           "power": "7",
-          "defense": "3"
+          "defense": "3",
+          "type_zh": "守护者 行动·攻击"
         },
         "2": {
           "pitch": "2",
@@ -1933,7 +1934,8 @@
           "pitch": "3",
           "cost": "3",
           "power": null,
-          "defense": "3"
+          "defense": "3",
+          "type_zh": "冰 守护者 行动"
         }
       }
     },
@@ -2242,7 +2244,8 @@
           "pitch": "3",
           "cost": "X3",
           "power": null,
-          "defense": "3"
+          "defense": "3",
+          "type_zh": "守护者 行动"
         }
       }
     },
@@ -2575,7 +2578,8 @@
           "pitch": "1",
           "cost": "4",
           "power": "8",
-          "defense": "3"
+          "defense": "3",
+          "type_zh": "守护者 行动·攻击"
         }
       }
     },
@@ -2790,7 +2794,8 @@
           "pitch": "1",
           "cost": "3",
           "power": "7",
-          "defense": "3"
+          "defense": "3",
+          "type_zh": "元素 守护者 行动·攻击"
         }
       }
     },
@@ -3950,7 +3955,9 @@
           "pitch": "1",
           "cost": "2",
           "power": null,
-          "defense": "7"
+          "defense": "7",
+          "type_zh": "守护者 防御反应",
+          "text_zh": "作为使用此牌的额外费用，你可以支付{r}{r}{r}{r}。\n若支付了此额外费用，此牌获得+3{d}。"
         },
         "2": {
           "pitch": "2",
@@ -4244,7 +4251,8 @@
           "pitch": "3",
           "cost": "3",
           "power": null,
-          "defense": "3"
+          "defense": "3",
+          "type_zh": "守护者 行动"
         }
       }
     },

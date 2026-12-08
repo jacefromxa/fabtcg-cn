@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "01_first_cogwarden": {
       "id": "01_first_cogwarden",
@@ -58,8 +58,24 @@
       "id": "act_of_glory",
       "chunk": "chunks/t3-guardian.json"
     },
+    "act_on_intel_haunts": {
+      "id": "act_on_intel_haunts",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "act_on_intel_plans": {
+      "id": "act_on_intel_plans",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "act_on_intel_whereabouts": {
+      "id": "act_on_intel_whereabouts",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "adaptive_alpha_mold": {
       "id": "adaptive_alpha_mold",
+      "chunk": "chunks/t2-equipment.json"
+    },
+    "adaptive_cadaver": {
+      "id": "adaptive_cadaver",
       "chunk": "chunks/t2-equipment.json"
     },
     "adaptive_dissolver": {
@@ -690,9 +706,29 @@
       "id": "baalghor_omen_of_the_end",
       "chunk": "chunks/heroes.json"
     },
+    "babaza": {
+      "id": "babaza",
+      "chunk": "chunks/heroes.json"
+    },
+    "babaza_bloodbeat_heartfather": {
+      "id": "babaza_bloodbeat_heartfather",
+      "chunk": "chunks/heroes.json"
+    },
+    "back_alley_bilebank": {
+      "id": "back_alley_bilebank",
+      "chunk": "chunks/t3-chaos.json"
+    },
+    "back_alley_bloodbank": {
+      "id": "back_alley_bloodbank",
+      "chunk": "chunks/t3-chaos.json"
+    },
     "back_alley_breakline": {
       "id": "back_alley_breakline",
       "chunk": "chunks/t1-generic.json"
+    },
+    "back_alley_plasmabank": {
+      "id": "back_alley_plasmabank",
+      "chunk": "chunks/t3-chaos.json"
     },
     "back_for_seconds": {
       "id": "back_for_seconds",
@@ -756,6 +792,10 @@
     },
     "bandana_of_the_blue_beyond": {
       "id": "bandana_of_the_blue_beyond",
+      "chunk": "chunks/t1-generic.json"
+    },
+    "banger": {
+      "id": "banger",
       "chunk": "chunks/t1-generic.json"
     },
     "bank_breaker": {
@@ -944,6 +984,10 @@
     },
     "beast_within": {
       "id": "beast_within",
+      "chunk": "chunks/t3-brute.json"
+    },
+    "beat_of_savagery": {
+      "id": "beat_of_savagery",
       "chunk": "chunks/t3-brute.json"
     },
     "beat_of_the_ironsong": {
@@ -1414,6 +1458,10 @@
       "id": "bloodied_strapping",
       "chunk": "chunks/t2-equipment.json"
     },
+    "bloodrot_courier": {
+      "id": "bloodrot_courier",
+      "chunk": "chunks/t3-chaos.json"
+    },
     "bloodrot_pox": {
       "id": "bloodrot_pox",
       "chunk": "chunks/t1-generic.json"
@@ -1614,6 +1662,10 @@
       "id": "bounding_demigon",
       "chunk": "chunks/t3-runeblade.json"
     },
+    "bounty_brim": {
+      "id": "bounty_brim",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "bracers_of_belief": {
       "id": "bracers_of_belief",
       "chunk": "chunks/t1-generic.json"
@@ -1633,6 +1685,10 @@
     "brainstorm": {
       "id": "brainstorm",
       "chunk": "chunks/t3-wizard.json"
+    },
+    "brainwave_reformer": {
+      "id": "brainwave_reformer",
+      "chunk": "chunks/t2-equipment.json"
     },
     "bramble_spark": {
       "id": "bramble_spark",
@@ -1673,6 +1729,10 @@
     "breach_flesh": {
       "id": "breach_flesh",
       "chunk": "chunks/t3-shadow.json"
+    },
+    "break_down_the_bloodline": {
+      "id": "break_down_the_bloodline",
+      "chunk": "chunks/t3-assassin.json"
     },
     "break_ground": {
       "id": "break_ground",
@@ -1733,6 +1793,10 @@
     "briar_warden_of_thorns": {
       "id": "briar_warden_of_thorns",
       "chunk": "chunks/heroes.json"
+    },
+    "bribe_the_guards": {
+      "id": "bribe_the_guards",
+      "chunk": "chunks/t3-assassin.json"
     },
     "bridge_of_damnation": {
       "id": "bridge_of_damnation",
@@ -1869,6 +1933,10 @@
     "by_the_book": {
       "id": "by_the_book",
       "chunk": "chunks/t3-revered.json"
+    },
+    "cadaver_handlers": {
+      "id": "cadaver_handlers",
+      "chunk": "chunks/t2-equipment.json"
     },
     "cadaverous_contraband": {
       "id": "cadaverous_contraband",
@@ -2029,6 +2097,10 @@
     "chane_bound_by_shadow": {
       "id": "chane_bound_by_shadow",
       "chunk": "chunks/heroes.json"
+    },
+    "change_of_mind": {
+      "id": "change_of_mind",
+      "chunk": "chunks/t3-mechanologist.json"
     },
     "channel_galcias_cradle": {
       "id": "channel_galcias_cradle",
@@ -2210,6 +2282,10 @@
       "id": "civic_steps",
       "chunk": "chunks/t2-equipment.json"
     },
+    "clambering_corpses": {
+      "id": "clambering_corpses",
+      "chunk": "chunks/t3-pirate.json"
+    },
     "clamp_press": {
       "id": "clamp_press",
       "chunk": "chunks/t3-mechanologist.json"
@@ -2338,6 +2414,10 @@
       "id": "codex_of_bloodrot",
       "chunk": "chunks/t3-assassin.json"
     },
+    "codex_of_exertion": {
+      "id": "codex_of_exertion",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "codex_of_frailty": {
       "id": "codex_of_frailty",
       "chunk": "chunks/t3-assassin.json"
@@ -2389,6 +2469,10 @@
     "cogwerx_dueling_pistol": {
       "id": "cogwerx_dueling_pistol",
       "chunk": "chunks/t3-mechanologist.json"
+    },
+    "cogwerx_gyrostriders": {
+      "id": "cogwerx_gyrostriders",
+      "chunk": "chunks/t2-equipment.json"
     },
     "cogwerx_prong_bot": {
       "id": "cogwerx_prong_bot",
@@ -2502,6 +2586,10 @@
       "id": "concealed_sedative",
       "chunk": "chunks/t2-equipment.json"
     },
+    "concoct_agony": {
+      "id": "concoct_agony",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "concoct_disorder": {
       "id": "concoct_disorder",
       "chunk": "chunks/t3-chaos.json"
@@ -2597,6 +2685,10 @@
     "contest_the_mindfield": {
       "id": "contest_the_mindfield",
       "chunk": "chunks/t3-wizard.json"
+    },
+    "continued_coercion": {
+      "id": "continued_coercion",
+      "chunk": "chunks/t3-assassin.json"
     },
     "convection_amplifier": {
       "id": "convection_amplifier",
@@ -2918,9 +3010,17 @@
       "id": "cut_through_the_facade",
       "chunk": "chunks/t1-generic.json"
     },
+    "cut_to_shreds": {
+      "id": "cut_to_shreds",
+      "chunk": "chunks/t3-pirate.json"
+    },
     "cut_to_the_chase": {
       "id": "cut_to_the_chase",
       "chunk": "chunks/t3-assassin.json"
+    },
+    "cutpurse_generosity": {
+      "id": "cutpurse_generosity",
+      "chunk": "chunks/t4-remaining.json"
     },
     "cutpurse_rapier": {
       "id": "cutpurse_rapier",
@@ -3078,6 +3178,10 @@
       "id": "death_touch",
       "chunk": "chunks/t3-assassin.json"
     },
+    "deathbeat_bludgeon": {
+      "id": "deathbeat_bludgeon",
+      "chunk": "chunks/t3-brute.json"
+    },
     "deathly_delight": {
       "id": "deathly_delight",
       "chunk": "chunks/t3-runeblade.json"
@@ -3094,9 +3198,17 @@
       "id": "deathmatch_arena",
       "chunk": "chunks/t1-generic.json"
     },
+    "deaths_door_knocker": {
+      "id": "deaths_door_knocker",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "debilitate": {
       "id": "debilitate",
       "chunk": "chunks/t3-guardian.json"
+    },
+    "decapitate_the_disloyal": {
+      "id": "decapitate_the_disloyal",
+      "chunk": "chunks/t3-assassin.json"
     },
     "decimator_great_axe": {
       "id": "decimator_great_axe",
@@ -3142,9 +3254,17 @@
       "id": "demonstrate_devotion",
       "chunk": "chunks/t3-ninja.json"
     },
+    "demoralize_the_dracai": {
+      "id": "demoralize_the_dracai",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "den_of_the_spider": {
       "id": "den_of_the_spider",
       "chunk": "chunks/t3-warrior.json"
+    },
+    "den_of_thieves": {
+      "id": "den_of_thieves",
+      "chunk": "chunks/t4-remaining.json"
     },
     "dense_blue_mist": {
       "id": "dense_blue_mist",
@@ -3168,6 +3288,10 @@
     },
     "desires_of_flesh": {
       "id": "desires_of_flesh",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "desperate_drive": {
+      "id": "desperate_drive",
       "chunk": "chunks/t3-assassin.json"
     },
     "destructive_aethertide": {
@@ -3518,6 +3642,10 @@
       "id": "drone_of_brutality",
       "chunk": "chunks/t1-generic.json"
     },
+    "drop_dead_bodice": {
+      "id": "drop_dead_bodice",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "drop_of_dragon_blood": {
       "id": "drop_of_dragon_blood",
       "chunk": "chunks/t3-draconic.json"
@@ -3638,6 +3766,10 @@
       "id": "earths_embrace",
       "chunk": "chunks/t3-earth-ice-elem.json"
     },
+    "easy_prey": {
+      "id": "easy_prey",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "ebbing_arcstride": {
       "id": "ebbing_arcstride",
       "chunk": "chunks/t3-illusionist.json"
@@ -3689,6 +3821,14 @@
     "edict_of_steel": {
       "id": "edict_of_steel",
       "chunk": "chunks/t3-warrior.json"
+    },
+    "eeny_meeny": {
+      "id": "eeny_meeny",
+      "chunk": "chunks/t4-remaining.json"
+    },
+    "eidetic_endpoint": {
+      "id": "eidetic_endpoint",
+      "chunk": "chunks/t3-ranger.json"
     },
     "eirinas_prayer": {
       "id": "eirinas_prayer",
@@ -3781,6 +3921,10 @@
     "embraforged_gauntlet": {
       "id": "embraforged_gauntlet",
       "chunk": "chunks/t2-equipment.json"
+    },
+    "emergency_services": {
+      "id": "emergency_services",
+      "chunk": "chunks/t3-assassin.json"
     },
     "emerging_avalanche": {
       "id": "emerging_avalanche",
@@ -3978,6 +4122,10 @@
       "id": "escalate_violence",
       "chunk": "chunks/t3-reviled.json"
     },
+    "escaped_subject": {
+      "id": "escaped_subject",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "essence_of_ancestry_body": {
       "id": "essence_of_ancestry_body",
       "chunk": "chunks/t3-illusionist.json"
@@ -4017,6 +4165,10 @@
     "evergreen": {
       "id": "evergreen",
       "chunk": "chunks/t3-earth-ice-elem.json"
+    },
+    "eviscerate_the_enervated": {
+      "id": "eviscerate_the_enervated",
+      "chunk": "chunks/t3-assassin.json"
     },
     "evo_atom_breaker": {
       "id": "evo_atom_breaker",
@@ -4178,6 +4330,10 @@
       "id": "exertion_bloom",
       "chunk": "chunks/t3-chaos.json"
     },
+    "exertion_courier": {
+      "id": "exertion_courier",
+      "chunk": "chunks/t3-chaos.json"
+    },
     "exorcism": {
       "id": "exorcism",
       "chunk": "chunks/t1-generic.json"
@@ -4205,6 +4361,10 @@
     "expendable_limbs": {
       "id": "expendable_limbs",
       "chunk": "chunks/t3-brute.json"
+    },
+    "expense_not_spared": {
+      "id": "expense_not_spared",
+      "chunk": "chunks/t3-assassin.json"
     },
     "exploding_aether": {
       "id": "exploding_aether",
@@ -4242,8 +4402,8 @@
       "id": "eye_of_ophidia",
       "chunk": "chunks/t1-generic.json"
     },
-    "ez_sqeez_bookie_syndicate": {
-      "id": "ez_sqeez_bookie_syndicate",
+    "ezy_sqeez_bookie_syndicate": {
+      "id": "ezy_sqeez_bookie_syndicate",
       "chunk": "chunks/t4-remaining.json"
     },
     "fabric_of_blossoms": {
@@ -4401,6 +4561,22 @@
     "fervent_forerunner": {
       "id": "fervent_forerunner",
       "chunk": "chunks/t1-generic.json"
+    },
+    "festering_exhaustion": {
+      "id": "festering_exhaustion",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "festering_rot": {
+      "id": "festering_rot",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "festering_weakness": {
+      "id": "festering_weakness",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "feverish_strike": {
+      "id": "feverish_strike",
+      "chunk": "chunks/t3-assassin.json"
     },
     "fiddle_dee": {
       "id": "fiddle_dee",
@@ -4638,6 +4814,14 @@
       "id": "flight_path",
       "chunk": "chunks/t2-equipment.json"
     },
+    "flip_the_balance_of_battle": {
+      "id": "flip_the_balance_of_battle",
+      "chunk": "chunks/t4-remaining.json"
+    },
+    "flip_the_script": {
+      "id": "flip_the_script",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "flittering_charge": {
       "id": "flittering_charge",
       "chunk": "chunks/t3-lightning.json"
@@ -4810,6 +4994,10 @@
       "id": "frazzle",
       "chunk": "chunks/t3-ranger.json"
     },
+    "free_of_burdens": {
+      "id": "free_of_burdens",
+      "chunk": "chunks/t1-generic.json"
+    },
     "freewheeling_renegades": {
       "id": "freewheeling_renegades",
       "chunk": "chunks/t1-generic.json"
@@ -4902,9 +5090,17 @@
       "id": "fulminate",
       "chunk": "chunks/t3-earth-ice-elem.json"
     },
+    "funded_research": {
+      "id": "funded_research",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "funeral_moon": {
       "id": "funeral_moon",
       "chunk": "chunks/t3-runeblade.json"
+    },
+    "fury": {
+      "id": "fury",
+      "chunk": "chunks/t3-brute.json"
     },
     "future_sight": {
       "id": "future_sight",
@@ -5710,6 +5906,10 @@
       "id": "helmsmans_peak",
       "chunk": "chunks/t1-generic.json"
     },
+    "hemlock_heels": {
+      "id": "hemlock_heels",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "hemorrhage_bore": {
       "id": "hemorrhage_bore",
       "chunk": "chunks/t3-ranger.json"
@@ -5832,6 +6032,10 @@
     },
     "hit_the_jackpot": {
       "id": "hit_the_jackpot",
+      "chunk": "chunks/t4-remaining.json"
+    },
+    "hit_the_top": {
+      "id": "hit_the_top",
       "chunk": "chunks/t4-remaining.json"
     },
     "hms_barracuda": {
@@ -6122,6 +6326,10 @@
       "id": "impulsive_desire",
       "chunk": "chunks/t3-assassin.json"
     },
+    "in_the_hot_zone": {
+      "id": "in_the_hot_zone",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "in_the_palm_of_your_hand": {
       "id": "in_the_palm_of_your_hand",
       "chunk": "chunks/t3-guardian.json"
@@ -6146,6 +6354,10 @@
       "id": "increase_the_tension",
       "chunk": "chunks/t3-ranger.json"
     },
+    "incubator_implanter": {
+      "id": "incubator_implanter",
+      "chunk": "chunks/t3-ranger.json"
+    },
     "indefensibly_honed": {
       "id": "indefensibly_honed",
       "chunk": "chunks/t3-warrior.json"
@@ -6165,6 +6377,10 @@
     "inertia": {
       "id": "inertia",
       "chunk": "chunks/t1-generic.json"
+    },
+    "inertia_courier": {
+      "id": "inertia_courier",
+      "chunk": "chunks/t3-chaos.json"
     },
     "inertia_trap": {
       "id": "inertia_trap",
@@ -6398,6 +6614,10 @@
       "id": "isolate",
       "chunk": "chunks/t3-assassin.json"
     },
+    "isolation_vestment": {
+      "id": "isolation_vestment",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "iyslander": {
       "id": "iyslander",
       "chunk": "chunks/heroes.json"
@@ -6466,6 +6686,10 @@
       "id": "just_a_nick",
       "chunk": "chunks/t3-assassin.json"
     },
+    "just_my_type": {
+      "id": "just_my_type",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "kabuto_of_imperial_authority": {
       "id": "kabuto_of_imperial_authority",
       "chunk": "chunks/t2-equipment.json"
@@ -6529,6 +6753,14 @@
     "kick_the_hornets_nest": {
       "id": "kick_the_hornets_nest",
       "chunk": "chunks/t1-generic.json"
+    },
+    "kickback": {
+      "id": "kickback",
+      "chunk": "chunks/t3-mechanologist.json"
+    },
+    "kill_confirmed": {
+      "id": "kill_confirmed",
+      "chunk": "chunks/t3-assassin.json"
     },
     "killjoy_the_crooked_blade": {
       "id": "killjoy_the_crooked_blade",
@@ -6598,6 +6830,10 @@
       "id": "kyloria",
       "chunk": "chunks/t3-illusionist.json"
     },
+    "lab_rat": {
+      "id": "lab_rat",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "lace_with_bloodrot": {
       "id": "lace_with_bloodrot",
       "chunk": "chunks/t3-ranger.json"
@@ -6633,6 +6869,10 @@
     "lair_of_the_spider": {
       "id": "lair_of_the_spider",
       "chunk": "chunks/t3-ninja.json"
+    },
+    "languid_pace": {
+      "id": "languid_pace",
+      "chunk": "chunks/t3-assassin.json"
     },
     "last_ditch_effort": {
       "id": "last_ditch_effort",
@@ -7158,6 +7398,10 @@
       "id": "mask_of_momentum",
       "chunk": "chunks/t2-equipment.json"
     },
+    "mask_of_one_million_eyes": {
+      "id": "mask_of_one_million_eyes",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "mask_of_perdition": {
       "id": "mask_of_perdition",
       "chunk": "chunks/t2-equipment.json"
@@ -7466,6 +7710,10 @@
       "id": "moray_le_fay",
       "chunk": "chunks/t3-pirate.json"
     },
+    "morbid_shears": {
+      "id": "morbid_shears",
+      "chunk": "chunks/t3-pirate.json"
+    },
     "mordred_tide": {
       "id": "mordred_tide",
       "chunk": "chunks/t3-runeblade.json"
@@ -7497,6 +7745,10 @@
     "mulch": {
       "id": "mulch",
       "chunk": "chunks/t3-guardian.json"
+    },
+    "murder_sprees": {
+      "id": "murder_sprees",
+      "chunk": "chunks/t2-equipment.json"
     },
     "murderous_rabble": {
       "id": "murderous_rabble",
@@ -7573,6 +7825,22 @@
     "nebulus_cycle": {
       "id": "nebulus_cycle",
       "chunk": "chunks/t3-illusionist.json"
+    },
+    "needlebane_coat": {
+      "id": "needlebane_coat",
+      "chunk": "chunks/t1-generic.json"
+    },
+    "needlebane_cowl": {
+      "id": "needlebane_cowl",
+      "chunk": "chunks/t1-generic.json"
+    },
+    "needlebane_gauntlets": {
+      "id": "needlebane_gauntlets",
+      "chunk": "chunks/t1-generic.json"
+    },
+    "needlebane_steppers": {
+      "id": "needlebane_steppers",
+      "chunk": "chunks/t1-generic.json"
     },
     "nekria": {
       "id": "nekria",
@@ -7854,6 +8122,10 @@
       "id": "on_a_knife_edge",
       "chunk": "chunks/t1-generic.json"
     },
+    "on_the_front_foot": {
+      "id": "on_the_front_foot",
+      "chunk": "chunks/t4-remaining.json"
+    },
     "on_the_horizon": {
       "id": "on_the_horizon",
       "chunk": "chunks/t1-generic.json"
@@ -7922,6 +8194,10 @@
       "id": "oscilio_scion_of_the_third_age",
       "chunk": "chunks/heroes.json"
     },
+    "otherworldly_ossuary": {
+      "id": "otherworldly_ossuary",
+      "chunk": "chunks/t3-pirate.json"
+    },
     "otherworldly_sins": {
       "id": "otherworldly_sins",
       "chunk": "chunks/t3-runeblade.json"
@@ -7937,6 +8213,10 @@
     "out_pace": {
       "id": "out_pace",
       "chunk": "chunks/t3-mechanologist.json"
+    },
+    "outbreak": {
+      "id": "outbreak",
+      "chunk": "chunks/t3-assassin.json"
     },
     "outed": {
       "id": "outed",
@@ -8038,6 +8318,10 @@
       "id": "pain_in_the_backside",
       "chunk": "chunks/t3-ninja.json"
     },
+    "painful_choice": {
+      "id": "painful_choice",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "painful_passage": {
       "id": "painful_passage",
       "chunk": "chunks/t3-runeblade.json"
@@ -8104,6 +8388,18 @@
     },
     "patient_zero": {
       "id": "patient_zero",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "patrons_lockbox_carriers": {
+      "id": "patrons_lockbox_carriers",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "patrons_lockbox_serums": {
+      "id": "patrons_lockbox_serums",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "patrons_lockbox_valuables": {
+      "id": "patrons_lockbox_valuables",
       "chunk": "chunks/t3-assassin.json"
     },
     "paupers_knife": {
@@ -8210,6 +8506,10 @@
       "id": "phantom_tidemaw",
       "chunk": "chunks/t3-illusionist.json"
     },
+    "phial_of_calamity": {
+      "id": "phial_of_calamity",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "phoenix_bannerman_arms": {
       "id": "phoenix_bannerman_arms",
       "chunk": "chunks/t3-draconic.json"
@@ -8254,6 +8554,10 @@
       "id": "pick_up_the_point",
       "chunk": "chunks/t3-ninja.json"
     },
+    "pick_your_poison": {
+      "id": "pick_your_poison",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "pick_yourself_up_off_the_floor": {
       "id": "pick_yourself_up_off_the_floor",
       "chunk": "chunks/t4-remaining.json"
@@ -8290,9 +8594,17 @@
       "id": "pink_visor",
       "chunk": "chunks/t2-equipment.json"
     },
+    "pinpoint_elimination": {
+      "id": "pinpoint_elimination",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "pint_of_strong_and_stout": {
       "id": "pint_of_strong_and_stout",
       "chunk": "chunks/t3-guardian.json"
+    },
+    "pint_with_a_pal": {
+      "id": "pint_with_a_pal",
+      "chunk": "chunks/t4-remaining.json"
     },
     "pitfall_trap": {
       "id": "pitfall_trap",
@@ -8301,6 +8613,14 @@
     "plague_hive": {
       "id": "plague_hive",
       "chunk": "chunks/t3-assassin.json"
+    },
+    "plague_mask": {
+      "id": "plague_mask",
+      "chunk": "chunks/t2-equipment.json"
+    },
+    "plaguewardens_wraps": {
+      "id": "plaguewardens_wraps",
+      "chunk": "chunks/t2-equipment.json"
     },
     "plan_for_the_worst": {
       "id": "plan_for_the_worst",
@@ -8634,6 +8954,10 @@
       "id": "proclamation_of_requisition",
       "chunk": "chunks/t2-equipment.json"
     },
+    "professional_rivalry": {
+      "id": "professional_rivalry",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "professor_teklovossen": {
       "id": "professor_teklovossen",
       "chunk": "chunks/heroes.json"
@@ -8641,6 +8965,10 @@
     "prognosticate": {
       "id": "prognosticate",
       "chunk": "chunks/t3-wizard.json"
+    },
+    "prolonged_illness": {
+      "id": "prolonged_illness",
+      "chunk": "chunks/t3-assassin.json"
     },
     "promise_of_plenty": {
       "id": "promise_of_plenty",
@@ -8762,6 +9090,10 @@
       "id": "puncture",
       "chunk": "chunks/t3-warrior.json"
     },
+    "puredew_panacea": {
+      "id": "puredew_panacea",
+      "chunk": "chunks/t1-generic.json"
+    },
     "pursue_to_the_edge_of_oblivion": {
       "id": "pursue_to_the_edge_of_oblivion",
       "chunk": "chunks/t1-generic.json"
@@ -8833,6 +9165,10 @@
     "quick_succession": {
       "id": "quick_succession",
       "chunk": "chunks/t3-runeblade.json"
+    },
+    "quickdigit_assemblers": {
+      "id": "quickdigit_assemblers",
+      "chunk": "chunks/t2-equipment.json"
     },
     "quickdodge_flexors": {
       "id": "quickdodge_flexors",
@@ -9174,6 +9510,10 @@
       "id": "regain_composure",
       "chunk": "chunks/t1-generic.json"
     },
+    "regain_momentum": {
+      "id": "regain_momentum",
+      "chunk": "chunks/t4-remaining.json"
+    },
     "regicide": {
       "id": "regicide",
       "chunk": "chunks/t3-assassin.json"
@@ -9233,6 +9573,10 @@
     "renounce_violence": {
       "id": "renounce_violence",
       "chunk": "chunks/t3-revered.json"
+    },
+    "repeat_reconnaissance": {
+      "id": "repeat_reconnaissance",
+      "chunk": "chunks/t3-assassin.json"
     },
     "requiem_for_the_damned": {
       "id": "requiem_for_the_damned",
@@ -9329,6 +9673,10 @@
     "reverent_rerebrace": {
       "id": "reverent_rerebrace",
       "chunk": "chunks/t2-equipment.json"
+    },
+    "reverse_psychology": {
+      "id": "reverse_psychology",
+      "chunk": "chunks/t4-remaining.json"
     },
     "revolting_gesture": {
       "id": "revolting_gesture",
@@ -9537,6 +9885,10 @@
     "robe_of_resourcefulness": {
       "id": "robe_of_resourcefulness",
       "chunk": "chunks/t2-equipment.json"
+    },
+    "rocket_powered_arrow": {
+      "id": "rocket_powered_arrow",
+      "chunk": "chunks/t3-mechanologist.json"
     },
     "rockslide_trap": {
       "id": "rockslide_trap",
@@ -9794,6 +10146,10 @@
       "id": "sadistic_scowl",
       "chunk": "chunks/t3-reviled.json"
     },
+    "sale_at_the_golden_anvil": {
+      "id": "sale_at_the_golden_anvil",
+      "chunk": "chunks/t4-remaining.json"
+    },
     "salt_the_wound": {
       "id": "salt_the_wound",
       "chunk": "chunks/t3-ninja.json"
@@ -9938,6 +10294,10 @@
       "id": "scout_the_periphery",
       "chunk": "chunks/t1-generic.json"
     },
+    "scouting_cloak": {
+      "id": "scouting_cloak",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "scouting_shot": {
       "id": "scouting_shot",
       "chunk": "chunks/t3-ranger.json"
@@ -10022,6 +10382,10 @@
       "id": "seasoned_saviour",
       "chunk": "chunks/t2-equipment.json"
     },
+    "second_salvos": {
+      "id": "second_salvos",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "second_strike": {
       "id": "second_strike",
       "chunk": "chunks/t3-lightning.json"
@@ -10057,6 +10421,18 @@
     "seduce_secrets": {
       "id": "seduce_secrets",
       "chunk": "chunks/t1-generic.json"
+    },
+    "seed_bloodrot": {
+      "id": "seed_bloodrot",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "seed_frailty": {
+      "id": "seed_frailty",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "seed_inertia": {
+      "id": "seed_inertia",
+      "chunk": "chunks/t3-assassin.json"
     },
     "seeds_of_agony": {
       "id": "seeds_of_agony",
@@ -10137,6 +10513,10 @@
     "sekem_archangel_of_ravages": {
       "id": "sekem_archangel_of_ravages",
       "chunk": "chunks/t3-light.json"
+    },
+    "self_determination": {
+      "id": "self_determination",
+      "chunk": "chunks/t1-generic.json"
     },
     "semblance": {
       "id": "semblance",
@@ -10438,6 +10818,22 @@
       "id": "sic_em_shot",
       "chunk": "chunks/t3-ranger.json"
     },
+    "sick_intent": {
+      "id": "sick_intent",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "sickening_exhaustion": {
+      "id": "sickening_exhaustion",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "sickening_rot": {
+      "id": "sickening_rot",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "sickening_weakness": {
+      "id": "sickening_weakness",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "sift": {
       "id": "sift",
       "chunk": "chunks/t1-generic.json"
@@ -10678,6 +11074,10 @@
       "id": "skittering_sands",
       "chunk": "chunks/t3-illusionist.json"
     },
+    "skull_candy": {
+      "id": "skull_candy",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "skull_crack": {
       "id": "skull_crack",
       "chunk": "chunks/t3-brute.json"
@@ -10757,6 +11157,10 @@
     "slice_and_dice": {
       "id": "slice_and_dice",
       "chunk": "chunks/t3-warrior.json"
+    },
+    "slice_the_sickly": {
+      "id": "slice_the_sickly",
+      "chunk": "chunks/t3-assassin.json"
     },
     "slice_up": {
       "id": "slice_up",
@@ -10874,6 +11278,18 @@
       "id": "sneak_attack",
       "chunk": "chunks/t3-assassin.json"
     },
+    "sneaking_exhaustion": {
+      "id": "sneaking_exhaustion",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "sneaking_rot": {
+      "id": "sneaking_rot",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "sneaking_weakness": {
+      "id": "sneaking_weakness",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "snow_under": {
       "id": "snow_under",
       "chunk": "chunks/t3-guardian.json"
@@ -10982,6 +11398,10 @@
       "id": "soul_of_existence",
       "chunk": "chunks/t3-shadow.json"
     },
+    "soul_of_existence__4": {
+      "id": "soul_of_existence__4",
+      "chunk": "chunks/t3-shadow.json"
+    },
     "soul_reaping": {
       "id": "soul_reaping",
       "chunk": "chunks/t3-shadow.json"
@@ -11025,6 +11445,18 @@
     "spark_spray": {
       "id": "spark_spray",
       "chunk": "chunks/t3-lightning.json"
+    },
+    "spawn_bloodrot": {
+      "id": "spawn_bloodrot",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "spawn_frailty": {
+      "id": "spawn_frailty",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "spawn_inertia": {
+      "id": "spawn_inertia",
+      "chunk": "chunks/t3-assassin.json"
     },
     "spears_of_surreality": {
       "id": "spears_of_surreality",
@@ -11113,6 +11545,10 @@
     "spike_pit_trap": {
       "id": "spike_pit_trap",
       "chunk": "chunks/t3-ranger.json"
+    },
+    "spike_slasher": {
+      "id": "spike_slasher",
+      "chunk": "chunks/t3-assassin.json"
     },
     "spike_with_bloodrot": {
       "id": "spike_with_bloodrot",
@@ -11322,6 +11758,10 @@
       "id": "starlight_striders",
       "chunk": "chunks/t2-equipment.json"
     },
+    "start_swinging": {
+      "id": "start_swinging",
+      "chunk": "chunks/t4-remaining.json"
+    },
     "starting_point": {
       "id": "starting_point",
       "chunk": "chunks/t2-equipment.json"
@@ -11398,6 +11838,10 @@
       "id": "step_between",
       "chunk": "chunks/t1-generic.json"
     },
+    "step_overs": {
+      "id": "step_overs",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "step_through_realms": {
       "id": "step_through_realms",
       "chunk": "chunks/t3-shadow.json"
@@ -11405,6 +11849,10 @@
     "sticky_fingers": {
       "id": "sticky_fingers",
       "chunk": "chunks/t4-remaining.json"
+    },
+    "stimtek_vest": {
+      "id": "stimtek_vest",
+      "chunk": "chunks/t2-equipment.json"
     },
     "sting_of_sorcery": {
       "id": "sting_of_sorcery",
@@ -11558,6 +12006,10 @@
       "id": "succumb_to_winter",
       "chunk": "chunks/t3-wizard.json"
     },
+    "sugar_casket": {
+      "id": "sugar_casket",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "summers_fall": {
       "id": "summers_fall",
       "chunk": "chunks/t3-earth-ice-elem.json"
@@ -11625,6 +12077,10 @@
     "surgical_extraction": {
       "id": "surgical_extraction",
       "chunk": "chunks/t3-assassin.json"
+    },
+    "surgical_gloves": {
+      "id": "surgical_gloves",
+      "chunk": "chunks/t2-equipment.json"
     },
     "surging_militia": {
       "id": "surging_militia",
@@ -11710,6 +12166,10 @@
       "id": "synapse_sparkcap",
       "chunk": "chunks/t2-equipment.json"
     },
+    "syncopated_heart_pump": {
+      "id": "syncopated_heart_pump",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "system_failure": {
       "id": "system_failure",
       "chunk": "chunks/t3-mechanologist.json"
@@ -11725,6 +12185,10 @@
     "tag_the_target": {
       "id": "tag_the_target",
       "chunk": "chunks/t3-ninja.json"
+    },
+    "tailored_targeting": {
+      "id": "tailored_targeting",
+      "chunk": "chunks/t3-assassin.json"
     },
     "taipanis_dracai_of_judgement": {
       "id": "taipanis_dracai_of_judgement",
@@ -11982,6 +12446,10 @@
       "id": "tenacity",
       "chunk": "chunks/t1-generic.json"
     },
+    "tenderized": {
+      "id": "tenderized",
+      "chunk": "chunks/t3-brute.json"
+    },
     "tension_in_the_air": {
       "id": "tension_in_the_air",
       "chunk": "chunks/t3-guardian.json"
@@ -12065,6 +12533,10 @@
     "the_old_switcheroo": {
       "id": "the_old_switcheroo",
       "chunk": "chunks/t3-reviled.json"
+    },
+    "the_spiders_cut": {
+      "id": "the_spiders_cut",
+      "chunk": "chunks/t3-assassin.json"
     },
     "the_suspense_is_killing_me": {
       "id": "the_suspense_is_killing_me",
@@ -12390,6 +12862,22 @@
       "id": "toughness",
       "chunk": "chunks/t1-generic.json"
     },
+    "tourney_blade_plate": {
+      "id": "tourney_blade_plate",
+      "chunk": "chunks/t2-equipment.json"
+    },
+    "tourney_flip_visor": {
+      "id": "tourney_flip_visor",
+      "chunk": "chunks/t2-equipment.json"
+    },
+    "tourney_hilt_holder": {
+      "id": "tourney_hilt_holder",
+      "chunk": "chunks/t2-equipment.json"
+    },
+    "tourney_poleyns": {
+      "id": "tourney_poleyns",
+      "chunk": "chunks/t2-equipment.json"
+    },
     "towering_titan": {
       "id": "towering_titan",
       "chunk": "chunks/t3-guardian.json"
@@ -12409,6 +12897,10 @@
     "trailblazing_aether": {
       "id": "trailblazing_aether",
       "chunk": "chunks/t3-wizard.json"
+    },
+    "trained_saurian": {
+      "id": "trained_saurian",
+      "chunk": "chunks/t4-remaining.json"
     },
     "trampling_trackers": {
       "id": "trampling_trackers",
@@ -12485,6 +12977,10 @@
     "trip_the_light_fantastic": {
       "id": "trip_the_light_fantastic",
       "chunk": "chunks/t3-lightning.json"
+    },
+    "triple_blind": {
+      "id": "triple_blind",
+      "chunk": "chunks/t3-assassin.json"
     },
     "tripwire_trap": {
       "id": "tripwire_trap",
@@ -12641,6 +13137,10 @@
     "united_we_stand": {
       "id": "united_we_stand",
       "chunk": "chunks/t3-light.json"
+    },
+    "unleash_pandemonium": {
+      "id": "unleash_pandemonium",
+      "chunk": "chunks/t4-remaining.json"
     },
     "unmake_the_underlings": {
       "id": "unmake_the_underlings",
@@ -12898,13 +13398,25 @@
       "id": "vipox",
       "chunk": "chunks/t1-generic.json"
     },
+    "viral_accelerant": {
+      "id": "viral_accelerant",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "viral_diffusion": {
       "id": "viral_diffusion",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "viral_sampling": {
+      "id": "viral_sampling",
       "chunk": "chunks/t3-assassin.json"
     },
     "virtuoso_bodice": {
       "id": "virtuoso_bodice",
       "chunk": "chunks/t2-equipment.json"
+    },
+    "virulent_cascade": {
+      "id": "virulent_cascade",
+      "chunk": "chunks/t3-assassin.json"
     },
     "virulent_touch": {
       "id": "virulent_touch",
@@ -12938,9 +13450,17 @@
       "id": "visit_anvilheim",
       "chunk": "chunks/t3-guardian.json"
     },
+    "visit_blades_edge": {
+      "id": "visit_blades_edge",
+      "chunk": "chunks/t4-remaining.json"
+    },
     "visit_goldmane_estate": {
       "id": "visit_goldmane_estate",
       "chunk": "chunks/t3-guardian.json"
+    },
+    "visit_smelters_point": {
+      "id": "visit_smelters_point",
+      "chunk": "chunks/t4-remaining.json"
     },
     "visit_the_blacksmith": {
       "id": "visit_the_blacksmith",
@@ -12949,6 +13469,10 @@
     "visit_the_boneyard": {
       "id": "visit_the_boneyard",
       "chunk": "chunks/t3-brute.json"
+    },
+    "visit_the_crystal_ball": {
+      "id": "visit_the_crystal_ball",
+      "chunk": "chunks/t4-remaining.json"
     },
     "visit_the_dawnsmith": {
       "id": "visit_the_dawnsmith",
@@ -13226,6 +13750,10 @@
       "id": "whisper_of_the_oracle",
       "chunk": "chunks/t1-generic.json"
     },
+    "whisper_shot": {
+      "id": "whisper_shot",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "whispering_mist": {
       "id": "whispering_mist",
       "chunk": "chunks/t3-mystic.json"
@@ -13310,6 +13838,10 @@
       "id": "wind_up_the_crowd",
       "chunk": "chunks/t3-brute.json"
     },
+    "windmill_spin": {
+      "id": "windmill_spin",
+      "chunk": "chunks/t4-remaining.json"
+    },
     "winds_of_eternity": {
       "id": "winds_of_eternity",
       "chunk": "chunks/t3-ninja.json"
@@ -13338,6 +13870,18 @@
       "id": "withstand",
       "chunk": "chunks/t3-guardian.json"
     },
+    "wound_excavation": {
+      "id": "wound_excavation",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "wound_excision": {
+      "id": "wound_excision",
+      "chunk": "chunks/t3-assassin.json"
+    },
+    "wound_extraction": {
+      "id": "wound_extraction",
+      "chunk": "chunks/t3-assassin.json"
+    },
     "wounded_bull": {
       "id": "wounded_bull",
       "chunk": "chunks/t1-generic.json"
@@ -13361,6 +13905,10 @@
     "wrecking_ball": {
       "id": "wrecking_ball",
       "chunk": "chunks/t3-brute.json"
+    },
+    "wristcuff_injectors": {
+      "id": "wristcuff_injectors",
+      "chunk": "chunks/t2-equipment.json"
     },
     "writhing_beast_hulk": {
       "id": "writhing_beast_hulk",
@@ -13445,6 +13993,14 @@
     "zoom_in": {
       "id": "zoom_in",
       "chunk": "chunks/t3-mechanologist.json"
+    },
+    "zuul": {
+      "id": "zuul",
+      "chunk": "chunks/heroes.json"
+    },
+    "zuul_clubcaste": {
+      "id": "zuul_clubcaste",
+      "chunk": "chunks/heroes.json"
     },
     "zyggy": {
       "id": "zyggy",

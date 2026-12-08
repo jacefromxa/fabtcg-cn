@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "adrenaline_rush": {
       "id": "adrenaline_rush",
@@ -464,6 +464,26 @@
           "cost": null,
           "power": null,
           "defense": "0"
+        }
+      }
+    },
+    "banger": {
+      "id": "banger",
+      "name_zh": "劲爆！",
+      "name_en": "Banger!",
+      "type_zh": "通用 行动·攻击",
+      "type_en": "",
+      "text_zh": "若此牌被防御，它获得+6力量。\n瞬间——弃掉此牌：创造一个银币衍生物。",
+      "text_en": "If this is defended, it gets +6{p}.\nInstant - Discard this: Create a Silver token.",
+      "source": "https://cards.fabtcg.com/card/banger/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "1",
+          "defense": "3"
         }
       }
     },
@@ -1679,10 +1699,11 @@
       "keywords": [],
       "variants": {
         "1": {
-          "pitch": 1,
-          "cost": 2,
-          "power": 6,
-          "defense": 3
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "3",
+          "type_zh": "通用 行动·攻击"
         }
       }
     },
@@ -3263,10 +3284,11 @@
       "keywords": [],
       "variants": {
         "1": {
-          "pitch": 1,
+          "pitch": "1",
           "cost": null,
           "power": null,
-          "defense": 1
+          "defense": "1",
+          "type_zh": "通用 阻挡"
         },
         "2": {
           "pitch": "2",
@@ -3560,6 +3582,38 @@
           "cost": null,
           "power": null,
           "defense": null
+        }
+      }
+    },
+    "free_of_burdens": {
+      "id": "free_of_burdens",
+      "name_zh": "卸下重担",
+      "name_en": "Free of Burdens",
+      "type_zh": "通用 行动·攻击",
+      "type_en": "",
+      "text_zh": "每回合一次瞬间——摧毁一个你控制的光环衍生物：此牌获得+1力量。",
+      "text_en": "Once per Turn Instant - Destroy an aura token you control: This gets +1{p}.",
+      "source": "https://cards.fabtcg.com/card/free_of_burdens/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "1": {
+          "pitch": "1",
+          "cost": "2",
+          "power": "6",
+          "defense": "2"
+        },
+        "2": {
+          "pitch": "2",
+          "cost": "2",
+          "power": "5",
+          "defense": "2"
+        },
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "2"
         }
       }
     },
@@ -5498,6 +5552,94 @@
         }
       }
     },
+    "needlebane_coat": {
+      "id": "needlebane_coat",
+      "name_zh": "针祸大衣",
+      "name_en": "Needlebane Coat",
+      "type_zh": "通用 装备·胸部",
+      "type_en": "",
+      "text_zh": "当此牌防御匕首时，此牌获得+1防御。\n刃碎",
+      "text_en": "When this defends a dagger, this gets +1{d}.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/needlebane_coat/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
+    "needlebane_cowl": {
+      "id": "needlebane_cowl",
+      "name_zh": "针祸头罩",
+      "name_en": "Needlebane Cowl",
+      "type_zh": "通用 装备·头部",
+      "type_en": "",
+      "text_zh": "当此牌防御匕首时，此牌获得+1防御。\n刃碎",
+      "text_en": "When this defends a dagger, this gets +1{d}.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/needlebane_cowl/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
+    "needlebane_gauntlets": {
+      "id": "needlebane_gauntlets",
+      "name_zh": "针祸护手",
+      "name_en": "Needlebane Gauntlets",
+      "type_zh": "通用 装备·手臂",
+      "type_en": "",
+      "text_zh": "当此牌防御匕首时，此牌获得+1防御。\n刃碎",
+      "text_en": "When this defends a dagger, this gets +1{d}.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/needlebane_gauntlets/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
+    "needlebane_steppers": {
+      "id": "needlebane_steppers",
+      "name_zh": "针祸战靴",
+      "name_en": "Needlebane Steppers",
+      "type_zh": "通用 装备·腿部",
+      "type_en": "",
+      "text_zh": "当此牌防御匕首时，此牌获得+1防御。\n刃碎",
+      "text_en": "When this defends a dagger, this gets +1{d}.\nBlade Break",
+      "source": "https://cards.fabtcg.com/card/needlebane_steppers/",
+      "status": "machine-draft",
+      "keywords": [
+        "Blade Break"
+      ],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": "1"
+        }
+      }
+    },
     "nimble_strike": {
       "id": "nimble_strike",
       "name_zh": "灵巧打击",
@@ -6935,6 +7077,26 @@
         }
       }
     },
+    "puredew_panacea": {
+      "id": "puredew_panacea",
+      "name_zh": "清露万灵药",
+      "name_en": "Puredew Panacea",
+      "type_zh": "通用 装备·副手",
+      "type_en": "",
+      "text_zh": "行动——摧毁此牌：治愈一个你控制的疾病。若如此做，获得1点生命。再动",
+      "text_en": "Action - Destroy this: Cure a disease you control. If you do, gain 1{h}. Go again",
+      "source": "https://cards.fabtcg.com/card/puredew_panacea/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "default": {
+          "pitch": null,
+          "cost": null,
+          "power": null,
+          "defense": null
+        }
+      }
+    },
     "pursue_to_the_edge_of_oblivion": {
       "id": "pursue_to_the_edge_of_oblivion",
       "name_zh": "追至遗忘边缘",
@@ -7679,10 +7841,11 @@
       "keywords": [],
       "variants": {
         "3": {
-          "pitch": 3,
-          "cost": 2,
-          "power": 4,
-          "defense": 3
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "3",
+          "type_zh": "通用 行动·攻击"
         }
       }
     },
@@ -8232,6 +8395,26 @@
         }
       }
     },
+    "self_determination": {
+      "id": "self_determination",
+      "name_zh": "自决",
+      "name_en": "Self-determination",
+      "type_zh": "通用 行动·攻击",
+      "type_en": "",
+      "text_zh": "瞬间——弃掉此牌：直到回合结束，对手不能在你的控制下创造衍生物。",
+      "text_en": "Instant - Discard this: Until end of turn, opponents can't create tokens under your control.",
+      "source": "https://cards.fabtcg.com/card/self_determination/",
+      "status": "machine-draft",
+      "keywords": [],
+      "variants": {
+        "3": {
+          "pitch": "3",
+          "cost": "2",
+          "power": "4",
+          "defense": "3"
+        }
+      }
+    },
     "shatter_sorcery": {
       "id": "shatter_sorcery",
       "name_zh": "粉碎巫术",
@@ -8265,10 +8448,11 @@
       "keywords": [],
       "variants": {
         "1": {
-          "pitch": 1,
-          "cost": 0,
+          "pitch": "1",
+          "cost": "0",
           "power": null,
-          "defense": 4
+          "defense": "4",
+          "type_zh": "通用 防御反应"
         }
       }
     },
@@ -8441,10 +8625,11 @@
       "keywords": [],
       "variants": {
         "1": {
-          "pitch": 1,
-          "cost": 0,
+          "pitch": "1",
+          "cost": "0",
           "power": null,
-          "defense": null
+          "defense": null,
+          "type_zh": "通用 瞬间"
         },
         "2": {
           "pitch": "2",
@@ -8537,10 +8722,11 @@
       "keywords": [],
       "variants": {
         "1": {
-          "pitch": 1,
-          "cost": 0,
+          "pitch": "1",
+          "cost": "0",
           "power": null,
-          "defense": 4
+          "defense": "4",
+          "type_zh": "通用 防御反应"
         },
         "2": {
           "pitch": "2",

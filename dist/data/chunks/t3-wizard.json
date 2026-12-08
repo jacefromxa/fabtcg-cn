@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0c77b8be2613",
+  "version": "22c301ddd71e",
   "cards": {
     "absorb_in_aether": {
       "id": "absorb_in_aether",
@@ -666,7 +666,7 @@
       "id": "comet_collision",
       "name_zh": "彗星碰撞",
       "name_en": "Comet Collision",
-      "type_zh": "闪电 法师 瞬间",
+      "type_zh": "闪电 法师 行动",
       "type_en": "",
       "text_zh": "对任意目标造成3点奥术伤害。\n星落——若本回合有一张瞬间牌被置入你的坟场，改为造成4点奥术伤害。",
       "text_en": "Deal 3 arcane damage to any target.\nStarfall - If an instant card has been put into your graveyard this turn, instead deal 4 arcane damage.",
@@ -724,7 +724,7 @@
       "id": "consign_to_cosmos_shock",
       "name_zh": "放逐至宇宙冲击",
       "name_en": "Consign to Cosmos // Shock",
-      "type_zh": "闪电 法师 行动·光ning 瞬间",
+      "type_zh": "闪电 法师 行动 // 闪电 瞬间",
       "type_en": "",
       "text_zh": "凝合\n从任意坟场中放逐X张瞬间和/或光环牌，X为本回合你造成的奥术伤害量。\n//\n对任意目标造成1点奥术伤害。",
       "text_en": "Meld\nBanish X instant and/or aura cards from any graveyard, where X is the amount of arcane damage you've dealt this turn.\n//\nDeal 1 arcane damage to any target.",
@@ -1933,7 +1933,7 @@
       "id": "null_shock",
       "name_zh": "无效冲击",
       "name_en": "Null // Shock",
-      "type_zh": "法师 瞬间·闪电 Instant",
+      "type_zh": "法师 瞬间 // 闪电 瞬间",
       "type_en": "",
       "text_zh": "凝合\n若目标瞬间牌的费用小于本回合你对对手英雄造成的奥术伤害总量，无效它。\n//\n对任意目标造成1点奥术伤害。",
       "text_en": "Meld\nIf target instant card has cost less than the total arcane damage you've dealt to opposing heroes this turn, negate it.\n//\nDeal 1 arcane damage to any target.",
@@ -2331,7 +2331,7 @@
       "id": "rampant_growth_life",
       "name_zh": "恣意生长//生命",
       "name_en": "Rampant Growth // Life",
-      "type_zh": "法师 瞬间·大地 Instant",
+      "type_zh": "法师 瞬间 // 大地 瞬间",
       "type_en": "",
       "text_zh": "凝合\n增幅X，X为本回合你获得的生命总量。\n//\n获得1点生命。",
       "text_en": "Meld\nAmp X, where X is the total {h} you've gained this turn.\n//\nGain 1{h}",
