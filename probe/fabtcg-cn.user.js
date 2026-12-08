@@ -3,7 +3,7 @@
 // @name:zh-CN     FABTCG中文悬浮窗
 // @name:en        FABTCG Chinese Tooltip
 // @namespace      https://talishar.net/
-// @version        0.7.46
+// @version        0.7.47
 // @description    支持市面主流 FABTCG 平台的简体中文卡牌悬浮窗，持续更新中。
 // @description:zh-CN 支持市面主流 FABTCG 平台的简体中文卡牌悬浮窗，持续更新中。
 // @description:en Show Simplified Chinese card info on mainstream FABTCG platforms — continuously updated.
@@ -1053,6 +1053,48 @@
   // preview is identified by size + fixed positioning rather than by class.
   // The tooltip anchors to this image so it sits beside the full card, not the
   // small hovered thumbnail.
+  //
+  // Size alone cannot separate the preview from the hand. Talishar's fanned
+  // hand (the default hand) keeps every hand card in a position:fixed stage and
+  // sizes them to 25% of the viewport height — just above the threshold below.
+  // A size-only scan therefore matched the leftmost hand card, so a beat after
+  // the correct translation appeared the tooltip "jumped" to the first card in
+  // hand. The native preview is portalled as a child of <body>, i.e. outside
+  // the app's #root tree, so fixed containers inside #root are rejected and the
+  // topmost portal wins.
+  function isInsideAppRoot(element, doc) {
+    let current = element;
+    let depth = 0;
+    while (current && depth < 64) {
+      if (String(current.id || '') === 'root') return true;
+      if (current === doc.body || current === doc.documentElement) return false;
+      current = current.parentElement || current.parentNode;
+      depth += 1;
+    }
+    return false;
+  }
+
+  // The preview lives in a fixed container; walk up to it so its stacking level
+  // and its position outside #root can be checked.
+  function fixedPreviewContainer(image, doc, browserRoot) {
+    let ancestor = image.parentElement;
+    let depth = 0;
+    while (ancestor && ancestor !== doc.body && depth < 64) {
+      let style = null;
+      try {
+        style = browserRoot.getComputedStyle(ancestor);
+      } catch (_) {
+        style = null;
+      }
+      if (style && style.position === 'fixed') {
+        return { element: ancestor, style: style };
+      }
+      ancestor = ancestor.parentElement;
+      depth += 1;
+    }
+    return null;
+  }
+
   function findCardPreviewImage(doc, browserRoot) {
     if (!doc || !doc.body || typeof doc.body.querySelectorAll !== 'function') return null;
     if (!browserRoot || typeof browserRoot.getComputedStyle !== 'function') return null;
@@ -1069,12 +1111,13 @@
     }
     const viewportHeight = Number(browserRoot.innerHeight) || 768;
     const minHeight = viewportHeight * 0.22;
+    let best = null;
     for (let i = 0; i < images.length; i++) {
       const img = images[i];
       // Talishar also places large ads and other overlays in fixed containers.
       // Its full-card hover preview is the only large image served from the
       // /cardimages/english/ path, so do not let an ad become the anchor.
-      if (isTalisharPage && !/\/cardimages\/english\//i.test(String(img.currentSrc || img.src || ''))) {
+      if (!/\/cardimages\/english\//i.test(String(img.currentSrc || img.src || ''))) {
         continue;
       }
       if (typeof img.getBoundingClientRect !== 'function') continue;
@@ -1085,19 +1128,20 @@
         continue;
       }
       if (!rect || rect.height < minHeight) continue;
-      let ancestor = img.parentElement;
-      while (ancestor && ancestor !== doc.body) {
-        let style;
-        try {
-          style = browserRoot.getComputedStyle(ancestor);
-        } catch (_) {
-          style = null;
-        }
-        if (style && style.position === 'fixed') return img;
-        ancestor = ancestor.parentElement;
+      const container = fixedPreviewContainer(img, doc, browserRoot);
+      if (!container) continue;
+      // Board and hand art live inside the app tree and are never the preview.
+      if (isInsideAppRoot(container.element, doc)) continue;
+      const zIndex = parseInt(container.style.zIndex, 10);
+      const stacking = Number.isFinite(zIndex) ? zIndex : 0;
+      // Keep document order on ties: a double-faced preview renders the other
+      // face before the face the pointer is on, and the first image is the one
+      // the native UI treats as current.
+      if (!best || stacking > best.stacking) {
+        best = { img: img, stacking: stacking };
       }
     }
-    return null;
+    return best ? best.img : null;
   }
 
   function calculatePanelPosition(anchorRect, panelSize, viewport, options) {

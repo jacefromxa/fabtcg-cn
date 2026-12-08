@@ -370,6 +370,112 @@ test('follow mode keeps repositioning when requestAnimationFrame is stalled', as
   }
 });
 
+// End-to-end shape of the reported bug: while the fanned hand (fixed stage,
+// 25vh hand cards) is on screen, hovering a board card and waiting for the
+// native preview must not re-resolve the tooltip to the first card in hand.
+test('hover keeps the hovered card when the fanned hand is on screen', async () => {
+  const sandbox = {
+    URL,
+    setTimeout,
+    clearTimeout,
+    requestAnimationFrame() { return 1; },
+    cancelAnimationFrame() {},
+    innerHeight: 800,
+    location: { hostname: 'talishar.net' },
+  };
+  const positions = new Map();
+  sandbox.getComputedStyle = (element) =>
+    positions.get(element) || { position: 'static', zIndex: 'auto' };
+  sandbox.window = sandbox;
+  runInNewContext(source, sandbox, { filename: sourcePath });
+
+  const fakeDocument = createFakeDocument();
+  fakeDocument.location = { hostname: 'talishar.net' };
+  const appRoot = fakeDocument.createElement('div');
+  appRoot.id = 'root';
+  fakeDocument.body.appendChild(appRoot);
+  fakeDocument.getElementById = (id) => (id === 'root' ? appRoot : null);
+
+  const cardImage = (src, height, parent) => {
+    const img = {
+      tagName: 'IMG',
+      src,
+      attributes: [{ name: 'src', value: src }],
+      getBoundingClientRect() {
+        return { left: 300, top: 200, right: 400, bottom: 200 + height, width: 100, height };
+      },
+    };
+    if (parent) {
+      parent.appendChild(img);
+      img.parentElement = parent;
+    }
+    return img;
+  };
+
+  // Player hand: fixed fan stage inside the app tree, cards at 25% viewport.
+  const fanStage = fakeDocument.createElement('div');
+  fanStage.className = 'fanStage';
+  appRoot.appendChild(fanStage);
+  const handSlot = fakeDocument.createElement('div');
+  fanStage.appendChild(handSlot);
+  handSlot.parentElement = fanStage;
+  const firstHandCard = cardImage(
+    'https://images.talishar.net/public/cardimages/english/command_and_conquer_red.webp',
+    200,
+    handSlot,
+  );
+
+  // Hovered board card, small enough to never look like the preview.
+  const boardSlot = fakeDocument.createElement('div');
+  appRoot.appendChild(boardSlot);
+  const hoveredCard = cardImage(
+    'https://images.talishar.net/public/cardimages/english/bloodrush_red.webp',
+    140,
+    boardSlot,
+  );
+
+  // Native preview: body portal, twice the hand card size, same card as hover.
+  const portal = fakeDocument.createElement('div');
+  portal.className = 'popUpContainer';
+  fakeDocument.body.appendChild(portal);
+  portal.parentElement = fakeDocument.body;
+  const portalInner = fakeDocument.createElement('div');
+  portal.appendChild(portalInner);
+  portalInner.parentElement = portal;
+  const previewImg = cardImage(
+    'https://images.talishar.net/public/cardimages/english/bloodrush_red.webp',
+    400,
+    portalInner,
+  );
+
+  positions.set(fanStage, { position: 'fixed', zIndex: 'auto' });
+  positions.set(portal, { position: 'fixed', zIndex: '10002' });
+  fakeDocument.body.querySelectorAll = () => [firstHandCard, hoveredCard, previewImg];
+
+  const instance = sandbox.FabCnProbe.installProbe(fakeDocument, {
+    command_and_conquer: { name_zh: '命令与征服', text_zh: '测试' },
+    bloodrush: { name_zh: '血腥冲锋', text_zh: '测试' },
+  });
+  const panel = appRoot.children.find((child) => child.id === 'fab-cn-probe-panel');
+  assert.ok(panel, 'tooltip panel should mount inside #root');
+
+  try {
+    fakeDocument.listeners.get('pointerover')({
+      target: hoveredCard,
+      clientX: 350,
+      clientY: 260,
+    });
+    assert.equal(panel.children[0].textContent, '血腥冲锋');
+
+    // The preview search resolves 300ms after the hover.
+    await new Promise((resolve) => setTimeout(resolve, 400));
+
+    assert.equal(panel.children[0].textContent, '血腥冲锋');
+  } finally {
+    instance.destroy();
+  }
+});
+
 test('userscript keeps listening when TCGplayer FAB content mounts after document-idle', () => {
   const earlyDocument = createFakeDocument();
   earlyDocument.location = { hostname: 'www.tcgplayer.com' };
@@ -1085,6 +1191,106 @@ test('findCardPreviewImage returns null on non-Talishar sites even if fixed imag
   };
 
   assert.equal(findCardPreviewImage(fakeDoc, fakeRoot), null);
+});
+
+// Talishar's default fanned hand keeps every hand card inside a position:fixed
+// stage and sizes the art to 25% of the viewport height, which is above the
+// preview's 22% threshold. Sizing alone therefore matched the leftmost hand
+// card and the tooltip "jumped" to the first card in hand a beat after the
+// hovered card resolved. The native preview is portalled outside #root, so that
+// is the only fixed card image allowed to become the anchor.
+function makeGameBoardDom() {
+  const body = {
+    tagName: 'BODY',
+    parentElement: null,
+    contains() { return true; },
+  };
+  const appRoot = { tagName: 'DIV', id: 'root', parentElement: body };
+  const fanStage = { tagName: 'DIV', className: 'fanStage', parentElement: appRoot };
+  const handSlot = { tagName: 'DIV', parentElement: fanStage };
+  const firstHandCard = {
+    tagName: 'IMG',
+    src: 'https://images.talishar.net/public/cardimages/english/command_and_conquer_red.webp',
+    parentElement: handSlot,
+    getBoundingClientRect() { return { height: 200 }; },
+  };
+  const portal = { tagName: 'DIV', className: 'popUpContainer', parentElement: body };
+  const portalInner = { tagName: 'DIV', parentElement: portal };
+  const previewImg = {
+    tagName: 'IMG',
+    src: 'https://images.talishar.net/public/cardimages/english/sink_below_red.webp',
+    parentElement: portalInner,
+    getBoundingClientRect() { return { height: 400 }; },
+  };
+  return { body, appRoot, fanStage, firstHandCard, portal, portalInner, previewImg };
+}
+
+test('findCardPreviewImage ignores the fixed fanned-hand stage and follows the body portal', () => {
+  const dom = makeGameBoardDom();
+  dom.body.querySelectorAll = () => [dom.firstHandCard, dom.previewImg];
+
+  const fakeDoc = {
+    location: { hostname: 'talishar.net' },
+    body: dom.body,
+  };
+  const fakeRoot = {
+    innerHeight: 800,
+    getComputedStyle(el) {
+      if (el === dom.fanStage) return { position: 'fixed', zIndex: 'auto' };
+      if (el === dom.portal) return { position: 'fixed', zIndex: '10002' };
+      return { position: 'static', zIndex: 'auto' };
+    },
+  };
+
+  assert.equal(findCardPreviewImage(fakeDoc, fakeRoot), dom.previewImg);
+});
+
+test('findCardPreviewImage stays empty when only the fanned hand is on screen', () => {
+  const dom = makeGameBoardDom();
+  dom.body.querySelectorAll = () => [dom.firstHandCard];
+
+  const fakeDoc = {
+    location: { hostname: 'talishar.net' },
+    body: dom.body,
+  };
+  const fakeRoot = {
+    innerHeight: 800,
+    getComputedStyle(el) {
+      if (el === dom.fanStage) return { position: 'fixed', zIndex: 'auto' };
+      return { position: 'static', zIndex: 'auto' };
+    },
+  };
+
+  // No preview yet: the tooltip must keep the hovered card instead of falling
+  // back to a hand card.
+  assert.equal(findCardPreviewImage(fakeDoc, fakeRoot), null);
+});
+
+test('findCardPreviewImage prefers the topmost portal over an earlier overlay', () => {
+  const dom = makeGameBoardDom();
+  const overlay = { tagName: 'DIV', className: 'overlay', parentElement: dom.body };
+  const overlayImg = {
+    tagName: 'IMG',
+    src: 'https://images.talishar.net/public/cardimages/english/sink_below_red.webp',
+    parentElement: overlay,
+    getBoundingClientRect() { return { height: 300 }; },
+  };
+  dom.body.querySelectorAll = () => [overlayImg, dom.previewImg];
+
+  const fakeDoc = {
+    location: { hostname: 'talishar.net' },
+    body: dom.body,
+  };
+  const fakeRoot = {
+    innerHeight: 800,
+    getComputedStyle(el) {
+      if (el === overlay) return { position: 'fixed', zIndex: '900' };
+      if (el === dom.portal) return { position: 'fixed', zIndex: '10002' };
+      return { position: 'static', zIndex: 'auto' };
+    },
+  };
+
+  assert.equal(findCardPreviewImage(fakeDoc, fakeRoot), dom.previewImg);
 });
 
 test('findCardAnchor preserves container anchor when pointer is inside container but outside child image', () => {
